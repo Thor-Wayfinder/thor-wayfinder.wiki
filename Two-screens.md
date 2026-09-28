@@ -31,7 +31,7 @@ You can choose the screen an app always opens on.
 2. Pick the app.
 3. Under **Opens on**, choose **Bottom** (or **Top**). The default is **Any screen**.
 
-When that app opens on the other screen, Wayfinder moves it to its screen. An app you moved yourself is left where you put it.
+When that app opens on the other screen, Wayfinder moves it to its screen. If you move it yourself while it's open, it stays where you put it. The next time you open it (after leaving it), it goes back to its **Opens on** screen.
 
 ## App pairs: two apps, one press
 
