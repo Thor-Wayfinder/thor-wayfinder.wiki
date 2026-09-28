@@ -2,7 +2,7 @@
 
 **App profiles** gives one app its own settings: the screen it opens on, the bottom screen, performance, fan, refresh rate, combos, controls, stick lights and its guide.
 
-**Nothing changes unless you set it.** Everything you don't touch stays as usual.
+**Nothing changes unless you set it.** Everything you don't touch stays as usual. (One exception: Firefox and browsers built on it move to the other screen by reopening there — see [below](#when-it-moves-to-the-other-screen-firefox).)
 
 ## Open it
 
@@ -26,6 +26,7 @@ Press an app. A window opens with two columns. Press **Done** (or **B**) to clos
 | Setting | Choices | What it does |
 |---|---|---|
 | **Opens on** | **Any screen** (default) / Top / Bottom | The screen this app always opens on. See [Two screens](Two-screens#opens-on-each-app-on-its-own-screen). |
+| **When it moves to the other screen** | **Automatic** (default) / Keep running / Reopen | How this app moves when you move or swap it. See [below](#when-it-moves-to-the-other-screen-firefox). |
 | **Bottom screen while *app* is on top** | **Usual** (default) / Keep on / Off | **Off** turns the bottom screen off when this app comes to the top screen. **Keep on** keeps it on (and stops the "turn it off when unused" timer). |
 | **Performance** | **Usual** / Standard / Medium / High | Usual = your AYN setting. |
 | **Fan** | **Usual** / Off / Quiet / Smart / Sports / Custom | |
@@ -50,6 +51,19 @@ Normally Wayfinder uses the controller's Back button (hold = move / swap, double
 - **Automatic** (default) — for RetroArch, Back goes to RetroArch when RetroArch's own settings use Back for a hotkey or the menu. For other apps, Wayfinder keeps Back.
 - **Wayfinder** — Wayfinder's Back (its taps, hold and combos).
 - **The game** — Back goes to the app (held too), and no Back combos work in this app.
+
+### When it moves to the other screen (Firefox)
+
+Most apps keep running when Wayfinder moves them to the other screen. A few don't like it: Firefox, and browsers built on Firefox, could crash after a move as soon as you selected a word or opened a menu. So these browsers **move by reopening** on the other screen instead: the app closes and opens again there, and your tabs come back.
+
+**When it moves to the other screen:**
+- **Automatic** (default) — Firefox-based browsers reopen; every other app keeps running.
+- **Keep running** — the app moves live, like other apps.
+- **Reopen** — the app closes and opens again on the other screen. Try it for an app that misbehaves after a move.
+
+The line above the choice says what happens for this app: "…it keeps running", or "…it reopens there (tabs and state reload)". For a Firefox-based browser on **Automatic**, it adds "(automatic: Firefox-based browsers reopen)".
+
+This is for when you **move or swap** the app (**Hold Back**, or the **Move / swap apps** tile). Reopening needs the Thor's system service (see [Help & status → System access](Help-troubleshooting-and-FAQ#system-access)); without it, the app moves live.
 
 ## How to: let one app keep Home and Back
 

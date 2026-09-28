@@ -76,6 +76,7 @@ These actions exist but have **no combo by default**. Give them one if you want:
 - **Top screen brighter**, **Top screen dimmer**, **Bottom screen brighter**, **Bottom screen dimmer** — one screen's brightness
 - **Louder**, **Quieter** — both screens, keeping their difference
 - **Top screen louder**, **Top screen quieter**, **Bottom screen louder**, **Bottom screen quieter** — one screen's volume
+- **Home on the top screen**, **Home on the bottom screen**, **Home on both screens** — send that screen (or both) home, wherever the controller is. See [Two screens](Two-screens#home-on-the-top-the-bottom-or-both-screens).
 
 Every action in this list can also go on the AYN button (tap or hold) or on a game button in [Game controls](Game-controls) (**Actions** tab).
 
@@ -101,11 +102,25 @@ Good to know:
 ### Open an app, a pair or a page with a combo
 
 At the bottom of the Combos page, under **OPEN WITH A COMBO**:
-- **+ An app** — pick an app from a grid (with a search box). It opens on the screen that has the controller.
+- **+ An app** — pick an app from a grid (with a search box). It opens on the screen you choose (see below).
 - **+ An app pair** — opens both apps, each on its screen.
 - **+ A Wayfinder page** — opens that page of Wayfinder.
 
 Then press your combo and **Save**. You can make several of these, each with its own combo.
+
+**Opens on** (apps only): after you press the combo, the card shows **Opens on**:
+- **The controller's screen** (default) — the app opens on the screen that has the controller.
+- **Top screen** — always on the top screen.
+- **Bottom screen** — always on the bottom screen.
+
+The combo's name says where, for example "Open *app* on the bottom screen". If the app is already open on the other screen, it's moved there. To change the screen of a combo you already made, press it in the list, press the combo again, pick **Opens on**, then **Save**.
+
+**How to open an app on the bottom screen with Home + L1**
+1. Go to **Controller → Combos — Home, Back and the AYN button** and scroll to **OPEN WITH A COMBO**.
+2. Press **+ An app** and pick the app.
+3. When it says "Listening", hold **Home** and press **L1**, then let go.
+4. Under **Opens on**, choose **Bottom screen**.
+5. Press **Save**.
 
 ## The AYN button: tap, hold and combos
 
@@ -117,7 +132,7 @@ At the top of **Controller → Combos**, under **AYN BUTTON**:
 
 A hold acts after about 0.6 seconds (1 second if you have AYN combos, to leave time for them), while you still hold the button. The AYN button never reaches the game.
 
-Each one can be any action from the Combos list (except Back), for example **Bottom screen off / on**, **Screenshot** or **Louder**.
+Each one can be any action from the Combos list (except Back), for example **Bottom screen off / on**, **Screenshot**, **Louder** or **Home on the bottom screen**.
 
 These two choices are also on the **Quick panel** page. They only show while **The AYN button opens the quick panel** is on (**Controller → Quick panel (AYN button)**, see [Quick panel](Quick-panel)).
 
@@ -134,7 +149,7 @@ Now hold the AYN button to turn the bottom screen off, and hold it again to turn
 3. When it says "Listening", hold the AYN button, press the other button, then let go.
 4. Press **Save**.
 
-When you press an AYN combo, the AYN button's own tap and hold don't run. Hold the AYN button for a moment to see its combos, like Home. (AYN combos need **The AYN button opens the quick panel** to be on.)
+When you press an AYN combo, the AYN button's own tap and hold don't run. Hold the AYN button for a moment to see its combos, like Home. If you also gave the AYN button a hold action, the list's last line is **keep holding**, followed by that action (for example bottom screen off / on): keep holding without pressing another button, and the action runs and the list closes. (AYN combos need **The AYN button opens the quick panel** to be on.)
 
 ## The cheat sheet: Hold Home
 

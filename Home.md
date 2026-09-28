@@ -32,14 +32,14 @@ Button letters (A, B, X, Y) in this wiki are the letters printed on the Thor. If
 - [Getting started](Getting-started) — install Wayfinder, the welcome tour, what it asks for, what "Ready" means.
 
 **Everyday use**
-- [Two screens](Two-screens) — move and swap apps, "Opens on", app pairs, recent apps, closing apps.
+- [Two screens](Two-screens) — move and swap apps, "Opens on", app pairs, recent apps, closing apps, Home on one screen or both.
 - [The controller](The-controller) — which screen the controller works on, combos, the Hold-Home cheat sheet, the AYN button, emergency off.
 - [Quick panel](Quick-panel) — the panel you open with the AYN button: brightness, volume, performance, shortcut tiles.
 - [Screens, brightness & sound](Screens-brightness-and-sound) — brightness and volume per screen, colour, volume boost, speaker fix, frame-rate counter, bottom screen off.
 
 **For games**
 - [Game controls](Game-controls) — **Home + X**: change a game's buttons, sticks, gyro, macros and chords, per app and per game.
-- [Keyboard & mouse](Keyboard-and-mouse) — **Home + Y**: keys and a trackpad on the other screen, plus the Wayfinder Keyboard.
+- [Keyboard & mouse](Keyboard-and-mouse) — **Home + Y**: keys and a trackpad on the other screen, plus the Wayfinder Keyboard (with emoji and a clipboard).
 - [App profiles](App-profiles) — settings for one app or one game.
 - [Guide & notes](Guide-and-notes) — a game guide and your own notes, next to the game.
 

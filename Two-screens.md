@@ -10,7 +10,7 @@ All the combos below are the **defaults**. You can change every one of them (see
 
 - If only one screen has an app, that app **moves** to the other screen. The screen it left goes back to its home screen.
 - If both screens have an app, the two apps **swap** places.
-- The app keeps running and keeps its place. It is not restarted.
+- The app keeps running and keeps its place. It is not restarted. (Except Firefox and browsers built on it: they **reopen** on the other screen and your tabs come back — see [App profiles](App-profiles#when-it-moves-to-the-other-screen-firefox).)
 
 You can also use the **Move / swap apps** tile in the [Quick panel](Quick-panel).
 
@@ -31,7 +31,9 @@ You can choose the screen an app always opens on.
 2. Pick the app.
 3. Under **Opens on**, choose **Bottom** (or **Top**). The default is **Any screen**.
 
-When that app opens on the other screen, Wayfinder moves it to its screen. If you move it yourself while it's open, it stays where you put it. The next time you open it (after leaving it), it goes back to its **Opens on** screen.
+When that app opens on the other screen, Wayfinder moves it to its screen. If you move it yourself while it's open, it stays where you put it. The next time you open it (once it's no longer on either screen), it goes back to its **Opens on** screen.
+
+A combo that opens an app can also choose its screen: see [The controller → Open an app, a pair or a page with a combo](The-controller#open-an-app-a-pair-or-a-page-with-a-combo).
 
 ## App pairs: two apps, one press
 
@@ -75,8 +77,10 @@ On the **App pairs** page: **Put my screens back after a restart** — "After th
 | B (or Back) | Go back to the app you came from |
 
 For a few seconds, a hint shows these buttons. You can change it in **Controller → Recent apps — the controller hint**:
-- **Full** (default), **Compact** (a slim line of symbols) or **Off**.
-- Where: **Top**, **Top left**, **Top right**, **Bottom left** or **Bottom right**.
+- **Words** (default) — one line of words: what each button does (browse, open, close, close all, home, back).
+- **Symbols** — the shortest version: one slim line of symbols (↗ open · ✕ close · ⌂ home · ↩ back).
+- **Off** — no hint. The buttons still work.
+- Where (for Words and Symbols): **Top** (default), **Top left**, **Top right**, **Bottom left** or **Bottom right**.
 
 The **Recent apps** tile in the Quick panel does the same.
 
@@ -102,6 +106,25 @@ It has **no combo by default**. To use it:
 Press **Home** alone: you go to the home screen **on the screen that has the controller** — top or bottom. (Android on its own only sends the top screen home.)
 
 On the bottom screen, Wayfinder goes back to the launcher it last saw there. If it hasn't seen one yet, it tries Android's second-screen home; if there is none, it says "No home screen found for this screen — open your launcher there once".
+
+### Home on the top, the bottom or both screens
+
+Three more actions send a chosen screen home, whichever screen has the controller:
+- **Home on the top screen** — the top screen goes to its home screen.
+- **Home on the bottom screen** — the bottom screen goes to its home screen.
+- **Home on both screens** — both screens go to their home screens.
+
+They have **no combo by default**. Put them on a combo (**Controller → Combos**), on the AYN button (tap or hold), or on a game button in [Game controls](Game-controls) (**Actions** tab, for example on a **Long press**).
+
+### How to: set up your two screens like a dual-screen launcher
+
+A few settings give you one-press control of both screens:
+
+1. **Home on both screens with a double-tap of Home:** go to **Controller → Combos — Home, Back and the AYN button**, press **A** on **Home on both screens**, press **Home** once, choose **Double-tap**, then **Save**. A single Home press still goes home on the controller's screen (it now waits a tiny moment, in case a second tap comes).
+2. **Home on the bottom screen with a triple-tap of Home:** same steps with **Home on the bottom screen** and **Triple-tap**. Or give it to the AYN button's hold: at the top of the Combos page, **AYN button — hold** → **Home on the bottom screen**.
+3. **Each app on its own screen:** in **App profiles**, set **Opens on** for the apps you always want on top or at the bottom (see ["Opens on"](#opens-on-each-app-on-its-own-screen) above).
+4. **Your favourite apps on a combo:** at the bottom of the Combos page, **+ An app** opens an app with a combo, on the screen you choose (**Opens on**: the controller's screen, the top screen or the bottom screen). See [The controller](The-controller#open-an-app-a-pair-or-a-page-with-a-combo).
+5. **Two apps at once:** save an [app pair](#app-pairs-two-apps-one-press) and open it from the Quick panel or with a combo.
 
 ## If Recent apps doesn't open
 

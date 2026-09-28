@@ -18,6 +18,7 @@ With only one screen, it can't open: "Keyboard & mouse needs the second screen".
 
 At the bottom of the deck:
 - **Sending to: *app*** — where the keys go.
+- **Clipboard** (the clipboard icon) — your last copied texts, to type into the game (see [below](#the-clipboard-button)).
 - **Give the controller to the game** — sends the controller back to the game's screen.
 
 When the deck closes, every key, modifier and mouse button it was holding is released.
@@ -55,6 +56,14 @@ Tabs at the top switch pads (only the open one shows its name):
 - **Two fingers** = a swipe.
 
 Wayfinder remembers which mode you used.
+
+### The Clipboard button
+
+Press the **clipboard icon** at the bottom of the deck: a row opens with your **last 5 copied texts** (newest first). Tap one to send it to the game's screen — Wayfinder types it there, key by key (this works in games that ignore paste). If the text has characters a keyboard can't type (some accents, emoji), Wayfinder pastes it instead, then puts your own clipboard back. Press the icon again to close the row.
+
+- The list is kept by the **Wayfinder Keyboard**, so it must be your keyboard (see [Turn it on](#turn-it-on)). If it isn't, the row says "The clipboard list needs Wayfinder Keyboard as your keyboard (Wayfinder → Keyboard)."
+- Nothing copied yet? The row says "Nothing copied yet — copy some text and it shows here."
+- Only text is kept, and nothing is saved or sent — see [The clipboard key](#the-clipboard-key) below.
 
 ### The right pad for each app
 
@@ -120,6 +129,26 @@ The first time the keyboard opens on the other screen, a short tip shows these b
 
 - **Hold Space and slide** left or right to move the text cursor.
 - Hold a letter for its accents.
+
+### Emoji
+
+Press the **🙂** key in the bottom row. The emoji page opens with three rows of emoji, in **five groups**: faces; hands and signs; hearts, animals and nature; games, gadgets and things; food and drink.
+
+- The **group key** (it shows the next group's emoji and **›**) steps to the next group.
+- **ABC** goes back to the letters (with the controller, **R2** does too).
+- Space, delete and Enter are on the emoji page's bottom row too.
+
+### The clipboard key
+
+The **clipboard key** (the clipboard icon in the bottom row) shows your **last 5 copied texts** in a strip above the keys, newest first. Tap one to type it (with the controller: push left or right to pick one — the same way you pick keys — then press **A**). **✕** closes the strip. When nothing has been copied yet, the key is greyed out and does nothing.
+
+The same list is on the **Clipboard** button of [Keyboard & mouse](#the-clipboard-button).
+
+How the list is kept:
+- **Only while Wayfinder Keyboard is your keyboard.** Android only lets the keyboard in use read the clipboard.
+- **In memory only** — never saved, never sent anywhere.
+- **Only text**, up to 20,000 characters per copy. Text that an app marks as sensitive (for example a password copied from a password manager) is skipped.
+- It's **forgotten** after an hour, when Android clears its clipboard, or when you choose another keyboard.
 
 ### Languages
 

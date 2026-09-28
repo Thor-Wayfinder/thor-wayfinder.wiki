@@ -40,7 +40,7 @@ Check **System access** on the Help & status page. If it isn't working: turn off
 Turn Wayfinder's combos off for that app only: **App profiles** → the app → **Wayfinder combos** → **Off**. Home and Back then work as usual in that app; your other apps keep their combos. If only Back is the problem, set that app's **Back button** to **The game** instead. See [App profiles](App-profiles#how-to-let-one-app-keep-home-and-back).
 
 ### Home on the bottom screen says "No home screen found for this screen"
-Wayfinder sends that screen back to the home screen it last saw there. If it hasn't seen one yet, it tries Android's second-screen home; if there is none, you see "No home screen found for this screen — open your launcher there once". Open your launcher (home screen app) on the bottom screen once; after that, Home can find it.
+Wayfinder sends that screen back to the home screen it last saw there. If it hasn't seen one yet, it tries Android's second-screen home; if there is none, you see "No home screen found for this screen — open your launcher there once". Open your launcher (home screen app) on the bottom screen once; after that, Home can find it. The same goes for the actions **Home on the bottom screen** and **Home on both screens**.
 
 ### No controller at all
 Hold **Home + Back for 5 seconds**. The input layer turns off and AYN's own controller comes back. Turn it on again from **Controller → Input layer**.
@@ -52,7 +52,13 @@ Wayfinder gives games a copy of the controller and hides AYN's. Turn **Input lay
 Some games only listen to controller #1. The Hub's status strip warns when the copy isn't #1 (a **Game controls** cell with an amber dot). Turning the input layer off and on fixes it.
 
 ### "Input layer couldn't start"
-If you see "Input layer couldn't start (…) — your controller works as usual", your controller still works normally; only Game controls, gyro and macros are paused. Try again from **Controller → Input layer**, or press the **Input layer** row under **Help & status → System access**. If it keeps failing, note the reason shown there and [report it](#report-a-bug).
+If you see "Input layer couldn't start (…) — your controller works as usual", your controller still works normally; only Game controls, gyro and macros are paused. Try again from **Controller → Input layer**, or press the **Input layer** row under **Help & status → System access**.
+
+The words in brackets say why. When Wayfinder couldn't trust its own helper file, the message says exactly what was wrong: the file is missing, it belongs to someone else (its owner), or other apps could change it (its permissions). The same reason shows on the **Input layer** row ("stopped: … — press to try again").
+
+Using Wayfinder in a second Android user or a work profile? The input layer works there too.
+
+If it keeps failing, note the exact reason shown and [report it](#report-a-bug).
 
 ### The controller works the wrong screen
 **Home + right stick up** sends it to the top screen, **Home + right stick down** to the bottom one. How it follows you (touch, where you send it, always top, always bottom) is on the Controller page. Hold Home to see which screen has it. See [The controller](The-controller).
@@ -72,7 +78,13 @@ By default, Wayfinder uses Back (hold = move / swap, and so on). In **App profil
 This works for any app, not only RetroArch.
 
 ### An app won't move, or restarts when it moves
-Most apps move fine, but a few heavy or unusual apps may restart or refuse to move.
+Most apps move fine, but a few heavy or unusual apps may restart or refuse to move. If an app misbehaves after a move, try **App profiles** → the app → **When it moves to the other screen** → **Reopen**: it then closes and opens again on the other screen. See [App profiles](App-profiles#when-it-moves-to-the-other-screen-firefox).
+
+### Firefox crashes after I move it
+Firefox and browsers built on it could crash after a move, as soon as you selected a word or opened a menu. So Wayfinder moves them by **reopening** them on the other screen: the browser closes and opens again there, and your tabs come back. This is automatic — nothing to set.
+
+- If it still crashes, check **App profiles** → the browser → **When it moves to the other screen**: it should say "it reopens there". Choose **Reopen** if a Firefox-based browser isn't recognised.
+- Reopening needs the Thor's system service: check **Help & status → System access** (see [above](#system-access)).
 
 ### I can't swap onto the other screen
 If a game or frontend draws its own second screen there, Wayfinder can't put an app under it and says: "…shows *app*'s second screen — an app can't go under it. Turn it off in *app* to swap."
@@ -85,6 +97,9 @@ Turn on **Quick panel → The AYN button opens the quick panel**.
 
 ### "Keyboard & mouse needs the second screen"
 The deck opens on the screen without the game, so it needs both screens.
+
+### The clipboard list is empty, or says it needs Wayfinder Keyboard
+Only the keyboard in use can read the clipboard, so the list is kept by **Wayfinder Keyboard** while it's your keyboard: use the big button at the top of Wayfinder → **Keyboard** (see [Turn it on](Keyboard-and-mouse#turn-it-on)). The list also empties after an hour, when Android clears its clipboard, or when you switch to another keyboard. A password you copied isn't in the list on purpose: text marked as sensitive is skipped. See [Keyboard & mouse](Keyboard-and-mouse#the-clipboard-key).
 
 ### "No gyro for this game"
 The **Gyro on / off** action only works for a game with gyro set up: **Home + X** → **Gyro**.

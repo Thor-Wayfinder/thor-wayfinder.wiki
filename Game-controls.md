@@ -55,7 +55,7 @@ At the bottom:
 | **Controller** | Another button. Press **Listen for a button**, then press the button it should become. Or pick it from the grid: any button, a D-pad direction (↑ Up, ↓ Down, ← Left, → Right), **Android Back** or **Nothing**. Turn on **Several at once** to press up to 4 buttons together (for example Select + Start). |
 | **Keyboard** | Up to 6 keyboard keys, **Together** or **One after another**. Two pages (switch with **L2 / R2**): **Main keyboard** and **Arrows, nav & numpad** (also media and web keys). |
 | **Mouse** | **Left click**, **Right click**, **Middle click**, **Wheel up** or **Wheel down** — for PC games (GameNative) and apps with a cursor. |
-| **Actions** | A Wayfinder action (for example Screenshot, Close this app, Gyro on / off, Louder, Top screen brighter). |
+| **Actions** | A Wayfinder action (for example Screenshot, Close this app, Gyro on / off, Louder, Top screen brighter, Home on both screens). |
 | **Macro** | A recorded sequence of presses (see below). |
 
 3. At the bottom, choose **How it fires**:

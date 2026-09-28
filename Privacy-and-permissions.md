@@ -12,7 +12,7 @@
 |---|---|
 | **Accessibility service** | Sees which app is on each screen, and reads the controller's buttons for combos. It takes a screenshot or a tap only when you ask for one (a screenshot, Recents' "Clear all", handing the controller to a screen). |
 | **The Thor's system service** | The one AYN's "Run script as root" uses. It moves apps, sets brightness and sleep, and runs the input layer (each game's own buttons). |
-| **Wayfinder Keyboard** (optional) | Types into text fields. Nothing you type is stored or sent. |
+| **Wayfinder Keyboard** (optional) | Types into text fields. Nothing you type is stored or sent. While it's your keyboard, it also keeps your last 5 copied texts for the clipboard key and the deck's Clipboard button — in memory only (see [The clipboard](#the-clipboard)). |
 | **Game detection** | Finds which game is running: the game file an emulator has open, and the game lists of Cocoon, RetroArch and GameNative. |
 
 Root and Shizuku are **not needed**. If you already have them, Wayfinder may use them as a backup: your root manager may ask once, and Shizuku asks for its permission. Saying no is fine to both.
@@ -43,6 +43,15 @@ Wayfinder's app also asks Android for these:
 ## Passwords
 
 In a password field, the Wayfinder Keyboard hides the text preview with dots, and the keyboard on the other screen is kept out of screenshots and recordings.
+
+## The clipboard
+
+The clipboard list (the [clipboard key](Keyboard-and-mouse#the-clipboard-key) and the deck's [Clipboard button](Keyboard-and-mouse#the-clipboard-button)) holds your last 5 copied texts:
+- It exists only while **Wayfinder Keyboard is your keyboard** — Android lets only the keyboard in use read the clipboard.
+- It stays **in memory only**: never saved to a file, never in a backup, never sent anywhere.
+- It keeps **only text**. Text that an app marks as sensitive (for example a password copied from a password manager) is **skipped**.
+- It's **forgotten** after an hour, when Android clears its clipboard, or as soon as you choose another keyboard.
+- When the deck's Clipboard button pastes a text, Wayfinder briefly puts it on the clipboard, then puts back what you had copied (if anything).
 
 ## Security
 

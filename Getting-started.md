@@ -69,7 +69,7 @@ Each line shows a ✓ when it's fine, or a button when it needs one press:
 - **Accessibility service** — required. It lets Wayfinder see which app is on each screen and read the controller. Without it, combos, moving apps and most features don't work.
 - **A status notification** — a silent notification ("Wayfinder — Running — open Wayfinder for settings") that keeps Wayfinder running.
 - **No battery optimisation** — so Android doesn't stop Wayfinder in the background.
-- **Wayfinder Keyboard** — optional, but recommended: it lets you type with the controller (see [Keyboard & mouse](Keyboard-and-mouse)). Your old keyboard stays available.
+- **Wayfinder Keyboard** — optional, but recommended: it lets you type with the controller, and it keeps the clipboard list (see [Keyboard & mouse](Keyboard-and-mouse)). Your old keyboard stays available.
 
 When the Thor's system service works, the tour turns these on for you in one press. If it can't, Android's own settings screen opens so you can do it there.
 
