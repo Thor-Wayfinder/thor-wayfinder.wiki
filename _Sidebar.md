@@ -1,0 +1,30 @@
+**[Home](Home)**
+
+**Start**
+- [Getting started](Getting-started)
+
+**Everyday**
+- [Two screens](Two-screens)
+- [The controller](The-controller)
+- [Quick panel](Quick-panel)
+- [Screens, brightness & sound](Screens-brightness-and-sound)
+
+**Games**
+- [Game controls](Game-controls)
+- [Keyboard & mouse](Keyboard-and-mouse)
+- [App profiles](App-profiles)
+- [Guide & notes](Guide-and-notes)
+
+**Your Thor**
+- [Stick lights](Stick-lights)
+- [Sleep & battery](Sleep-and-battery)
+- [Appearance](Appearance)
+
+**Help**
+- [Help, troubleshooting & FAQ](Help-troubleshooting-and-FAQ)
+- [Privacy & permissions](Privacy-and-permissions)
+
+---
+[Download Wayfinder](https://github.com/Thor-Wayfinder/thor-wayfinder/releases/latest) · [Report a bug](https://github.com/Thor-Wayfinder/thor-wayfinder/issues)
+
+<sub>This wiki is written with AI help and checked against the app.</sub>

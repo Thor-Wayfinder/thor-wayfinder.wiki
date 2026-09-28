@@ -1,0 +1,57 @@
+# Privacy & permissions
+
+## In short
+
+- **Nothing is collected or sent.**
+- The only internet use is the optional **Guide** page (a small browser: a DuckDuckGo search for your game, or a page you pinned — when you open it, or automatically for apps where you turned the Guide on), the **Ko-fi** support link, and a **once-a-day update check**: Wayfinder asks GitHub for the latest version number (turn it off in **Help & status → Check for updates**).
+- Wayfinder needs more access than most apps. Below is what, and why.
+
+## What Wayfinder uses, and why
+
+| Access | Why |
+|---|---|
+| **Accessibility service** | Sees which app is on each screen, and reads the controller's buttons for combos. It takes a screenshot or a tap only when you ask for one (a screenshot, Recents' "Clear all", handing the controller to a screen). |
+| **The Thor's system service** | The one AYN's "Run script as root" uses. It moves apps, sets brightness and sleep, and runs the input layer (each game's own buttons). |
+| **Wayfinder Keyboard** (optional) | Types into text fields. Nothing you type is stored or sent. |
+| **Game detection** | Finds which game is running: the game file an emulator has open, and the game lists of Cocoon, RetroArch and GameNative. |
+
+Root and Shizuku are **not needed**. If you already have them, Wayfinder may use them as a backup: your root manager may ask once, and Shizuku asks for its permission. Saying no is fine to both.
+
+## Android permissions
+
+Wayfinder's app also asks Android for these:
+
+| Permission | Used for |
+|---|---|
+| See installed apps | Listing your apps (App profiles, app pairs, "Open an app" combos) and opening them. |
+| Ignore battery optimisation | So Android doesn't stop Wayfinder in the background. |
+| Notifications | The silent "Wayfinder — Running" notification that keeps it running. |
+| Close background apps | A backup way to close apps. |
+| Vibration | Short vibrations on actions. |
+| Internet | The Guide page, and the once-a-day update check. |
+| Wi-Fi and network state | Sleep actions. |
+| Keep awake / exact alarms | "Stay awake", and waiting the right time before sleep actions. |
+| Audio settings | The speaker sound fix and the volume boost. |
+
+## Your files
+
+- **Screenshots** are saved in **Pictures / Screenshots**; **screen recordings** in **Movies/Wayfinder**. They capture everything shown, including what apps hide from screenshots (passwords, banking).
+- **Backups** and **shared controls** are saved in **Download / Wayfinder** — only when you ask.
+- A backup made on your Thor can only be fully restored by the same installation of Wayfinder (it's signed with a key that stays on the device). Any other backup file only gives back controller mappings.
+- **Shared controls** files carry only controller mappings — never Wayfinder's combos, actions or system keys — and macros arrive switched off.
+
+## Passwords
+
+In a password field, the Wayfinder Keyboard hides the text preview with dots, and the keyboard on the other screen is kept out of screenshots and recordings.
+
+## Security
+
+Wayfinder's code went through dedicated security review passes before release. What was checked and what was fixed is described in [SECURITY.md](https://github.com/Thor-Wayfinder/thor-wayfinder/blob/main/SECURITY.md).
+
+The source code is published so anyone can audit it.
+
+To report a security problem, please don't open a public issue: use **Report a vulnerability** on the repository's **Security** tab.
+
+## See also
+- [Getting started](Getting-started)
+- [Guide & notes](Guide-and-notes)
