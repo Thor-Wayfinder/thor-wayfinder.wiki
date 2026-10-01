@@ -2,6 +2,7 @@
 
 **Start**
 - [Getting started](Getting-started)
+- [Features & simple setup](Features-and-simple-setup)
 
 **Everyday**
 - [Two screens](Two-screens)
@@ -12,7 +13,7 @@
 **Games**
 - [Game controls](Game-controls)
 - [Keyboard & mouse](Keyboard-and-mouse)
-- [App profiles](App-profiles)
+- [The Games page](App-profiles)
 - [Guide & notes](Guide-and-notes)
 
 **Your Thor**

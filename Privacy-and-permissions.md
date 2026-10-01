@@ -3,7 +3,7 @@
 ## In short
 
 - **Nothing is collected or sent.**
-- The only internet use is the optional **Guide** page (a small browser: a DuckDuckGo search for your game, or a page you pinned — when you open it, or automatically for apps where you turned the Guide on), the **Ko-fi** support link, and a **once-a-day update check**: Wayfinder asks GitHub for the latest version number (turn it off in **Help & status → Check for updates**).
+- The only internet use is the optional **Guide** page (a small browser: a DuckDuckGo search for your game, or a page you pinned — when you open it, or automatically for apps where you turned the Guide on), the **Ko-fi** support link, and a **once-a-day update check**: Wayfinder asks GitHub for the latest version number (turn it off in **More → Help & status → Check for updates**).
 - Wayfinder needs more access than most apps. Below is what, and why.
 
 ## What Wayfinder uses, and why
@@ -23,7 +23,7 @@ Wayfinder's app also asks Android for these:
 
 | Permission | Used for |
 |---|---|
-| See installed apps | Listing your apps (App profiles, app pairs, "Open an app" combos) and opening them. |
+| See installed apps | Listing your apps (the Games page, app pairs, "Open an app" combos) and opening them. |
 | Ignore battery optimisation | So Android doesn't stop Wayfinder in the background. |
 | Notifications | The silent "Wayfinder — Running" notification that keeps it running. |
 | Close background apps | A backup way to close apps. |
@@ -31,7 +31,8 @@ Wayfinder's app also asks Android for these:
 | Internet | The Guide page, and the once-a-day update check. |
 | Wi-Fi and network state | Sleep actions. |
 | Keep awake / exact alarms | "Stay awake", and waiting the right time before sleep actions. |
-| Audio settings | The speaker sound fix and the volume boost. |
+| Audio settings | The speaker sound fix, the headphones & Bluetooth EQ and the volume boost. |
+| Run at start-up | About a minute after the Thor starts, a check that Wayfinder's service is running — Android sometimes stops it while the Thor starts (see [Help](Help-troubleshooting-and-FAQ#wayfinder-is-off-after-a-restart)). |
 
 ## Your files
 

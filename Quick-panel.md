@@ -11,15 +11,19 @@ The game keeps running under it — it doesn't pause. It also opens over a dual-
 
 If you prefer AYN's own drawer: Wayfinder → **Quick panel** → turn off **The AYN button opens the quick panel**. The AYN button then opens AYN's drawer again. Nothing of AYN's is changed either way.
 
+While it's off, the Hub has no **Quick panel** card. To turn it back on: **More → Features → Quick panel** (see [Features & simple setup](Features-and-simple-setup)).
+
+**Want both?** Keep the quick panel on the AYN button's tap, and put **AYN's drawer** on its hold (see [The controller](The-controller#the-ayn-button-tap-hold-and-combos)).
+
 ### Does the panel take the controller?
 
-Wayfinder → **Quick panel** → **The panel takes the controller**:
+Wayfinder → **Quick panel** → **More options** → **The panel takes the controller**:
 - **On** (default) — the D-pad and A move around the panel, B closes it. The game gets the controller back when it closes.
 - **Off** — the panel is touch-only and the game keeps the controller while it's open. Close it with the AYN button or ✕.
 
 ### Tap and hold
 
-The AYN button can do two things: a **tap** (default: the Quick panel) and a **hold** (default: **Same as a tap**). Each can be almost any Wayfinder action (for example Bottom screen off / on, Screenshot or Louder). Change them in **Controller → Combos** (top of the page) or on the **Quick panel** page. The AYN button can also start combos (hold it and press another button, like **AYN + X**). See [The controller](The-controller#the-ayn-button-tap-hold-and-combos).
+The AYN button can do two things: a **tap** (default: the Quick panel) and a **hold** (default: **Same as a tap**). Each can be almost any Wayfinder action (for example Bottom screen off / on, Screenshot, Louder or AYN's drawer). Change them in **Controller → Combos** (top of the page) or on the **Quick panel** page. The AYN button can also start combos (hold it and press another button, like **AYN + X**). See [The controller](The-controller#the-ayn-button-tap-hold-and-combos).
 
 ## What's on the panel
 
@@ -50,7 +54,7 @@ The panel shows your tiles, four per row. A tile lights up when it's on.
 
 **Default tiles:** Performance, Fan, Refresh rate, Frame rate, Controller lock, Screenshot, Keyboard & mouse, Game controls, Recent apps, App pairs.
 
-There are 45 tiles to choose from, in three groups:
+There are 45 tiles to choose from, in three groups. You can also add tiles that open an app, an app pair or a Wayfinder page ([below](#tiles-that-open-an-app-a-pair-or-a-page)).
 
 ### Wayfinder
 
@@ -62,7 +66,7 @@ There are 45 tiles to choose from, in three groups:
 | **Controller lock** | Keeps the controller on the top or the bottom screen. Each press switches. |
 | **Frame rate** | The frame-rate counter. Each press: FPS → + battery → + temps → Hidden. |
 | **Gyro** | The game's gyro on or off ("Not set up" if the game has no gyro). |
-| **Screenshot** | Takes a screenshot (top, bottom or both — you choose in Screens & power). |
+| **Screenshot** | Takes a screenshot (top, bottom or both — you choose in Screens → More options → Screenshots). |
 | **Recent apps** | Opens recent apps on the screen with the controller. |
 | **Close background** | Closes background apps; the apps on the two screens stay open. |
 | **Bottom screen** | Turns the bottom screen off (touch it to turn it back on). |
@@ -100,7 +104,7 @@ There are 45 tiles to choose from, in three groups:
 
 | Tile | What it does |
 |---|---|
-| **Performance** | Standard → Medium → High. |
+| **Performance** | Standard → Medium → High. With ClusterTune or Pulse installed it shows their name and changes nothing (see [ClusterTune, Pulse and other apps](App-profiles#clustertune-pulse-and-other-apps)). |
 | **Fan** | Quiet → Smart → Sports → Custom (your own curve). |
 | **Fan curve** | Opens AYN's fan-curve editor. |
 | **Refresh rate** | 60 Hz ↔ 120 Hz. |
@@ -109,10 +113,26 @@ There are 45 tiles to choose from, in three groups:
 | **Mouse mode** | AYN's virtual mouse: once on, click L3 or R3 and that stick moves a pointer. |
 | **Force landscape** | Forces every app sideways. |
 | **Vibration** | Rumble and vibration on / off. |
-| **Direct power** | When plugged in, runs the Thor straight from the charger instead of charging the battery. |
-| **80 % limit** | Stops charging at 80 %. |
+| **Direct power** | When plugged in, runs the Thor straight from the charger instead of charging the battery. Also in **Battery → Charging**. |
+| **80 % limit** | Stops charging at 80 %. Also in **Battery → Charging**. |
 
 The Android and Thor switches use the Thor's system service. If it isn't reachable, they do nothing (see [Help, troubleshooting & FAQ](Help-troubleshooting-and-FAQ)).
+
+### Tiles that open an app, a pair or a page
+
+| Tile | What it does |
+|---|---|
+| **An app** | Shows the app's own icon. Opens the app on the screen with the controller. |
+| **An app pair** | Opens both apps of the pair, each on its screen. |
+| **A Wayfinder page** | Opens that page of Wayfinder (for example **Combos**, **Sound** or **Stick lights**). The controller goes with it. |
+
+The panel closes first, then the app, pair or page opens.
+
+**To add one:** **Arrange** → **Add — a tile that opens…** → **+ An app**, **+ An app pair** or **+ A Wayfinder page**, then pick one. Apps are shown with their icons, with a search box ("Find an app…"). **Cancel** (or **B**) goes back without adding.
+
+If you uninstall the app, or delete the pair, its tile goes away.
+
+If you turned **Keyboard & mouse** or **Game controls** off in [Features](Features-and-simple-setup), their tiles (and the **Gyro** tile) are hidden.
 
 ## Arrange the panel
 
@@ -123,6 +143,7 @@ Press **Arrange** at the top of the panel.
 **Tiles:**
 - "In the panel (N) — hold a tile and drag it to move it" shows your tiles.
 - Below, **Add — Wayfinder**, **Add — Android** and **Add — Thor** show the tiles you can add.
+- **Add — a tile that opens…** adds a tile for an app, an app pair or a Wayfinder page ([above](#tiles-that-open-an-app-a-pair-or-a-page)).
 - **Back to the default set** resets them.
 - Select or tap a tile to read what it does.
 
@@ -138,12 +159,14 @@ You can also arrange the tiles from Wayfinder → **Quick panel**, under **Short
 
 ## The Quick panel page in Wayfinder
 
-Wayfinder → **Quick panel** (or **Controller → Quick panel (AYN button)**) has:
+Wayfinder → **Quick panel** has:
 - **The AYN button opens the quick panel** (on by default)
-- **AYN button — tap** and **AYN button — hold**
+- **AYN button — tap** and **AYN button — hold** (only while the switch above is on)
+- **Shortcuts** — the tile editor (the same as **Arrange** in the panel)
+
+Under **More options**:
 - **The panel takes the controller**
 - **App pairs** — see [Two screens](Two-screens#app-pairs-two-apps-one-press)
-- **Shortcuts** — the tile editor
 
 ## See also
 - [Screens, brightness & sound](Screens-brightness-and-sound)

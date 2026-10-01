@@ -24,29 +24,30 @@ The Thor has a few buttons and screens with special names. This wiki uses them a
 | **The Hub** | Wayfinder's main screen — the app you open from your app list. |
 | **A combo** | Home, Back or the AYN button, plus another button (for example **Home + X**). |
 
-Button letters (A, B, X, Y) in this wiki are the letters printed on the Thor. If you set Wayfinder to show the Xbox names, the letters on screen can be different (see [The controller](The-controller)).
+Button letters (A, B, X, Y) in this wiki are the letters printed on the Thor. If you set Wayfinder to show the Xbox names or the PlayStation symbols, the names on screen can be different (see [The controller](The-controller#face-buttons-and-button-names)).
 
 ## Where to go
 
 **Start here**
-- [Getting started](Getting-started) — install Wayfinder, the welcome tour, what it asks for, what "Ready" means.
+- [Getting started](Getting-started) — install Wayfinder, the welcome tour, the Hub, what it asks for, what "Ready" means.
+- [Features & simple setup](Features-and-simple-setup) — just the screen switcher, or everything; turn parts on or off.
 
 **Everyday use**
 - [Two screens](Two-screens) — move and swap apps, "Opens on", app pairs, recent apps, closing apps, Home on one screen or both.
-- [The controller](The-controller) — which screen the controller works on, combos, the Hold-Home cheat sheet, the AYN button, emergency off.
-- [Quick panel](Quick-panel) — the panel you open with the AYN button: brightness, volume, performance, shortcut tiles.
-- [Screens, brightness & sound](Screens-brightness-and-sound) — brightness and volume per screen, colour, volume boost, speaker fix, frame-rate counter, bottom screen off.
+- [The controller](The-controller) — which screen the controller works on, combos, the Hold-Home cheat sheet, the AYN button, the input layer, emergency off.
+- [Quick panel](Quick-panel) — the panel you open with the AYN button: brightness, volume, performance, shortcut tiles (also tiles that open an app, an app pair or a Wayfinder page).
+- [Screens, brightness & sound](Screens-brightness-and-sound) — the Screens page (brightness, bottom screen off, colour) and the Sound page (volume per screen, speaker fix, headphones & Bluetooth EQ, volume boost).
 
 **For games**
 - [Game controls](Game-controls) — **Home + X**: change a game's buttons, sticks, gyro, macros and chords, per app and per game.
 - [Keyboard & mouse](Keyboard-and-mouse) — **Home + Y**: keys and a trackpad on the other screen, plus the Wayfinder Keyboard (with emoji and a clipboard).
-- [App profiles](App-profiles) — settings for one app or one game.
+- [Games](App-profiles) — settings for one game or app: its screen, performance, controller and lights.
 - [Guide & notes](Guide-and-notes) — a game guide and your own notes, next to the game.
 
 **Your Thor**
 - [Stick lights](Stick-lights) — the lights around the sticks.
-- [Sleep & battery](Sleep-and-battery) — less battery used while asleep, the lid guard, standby stats.
-- [Appearance](Appearance) — theme, glass, which screen Wayfinder opens on.
+- [Sleep & battery](Sleep-and-battery) — the Battery page: what the Thor draws now, charging (80 % limit, direct power), sleep & standby.
+- [Appearance](Appearance) — theme, your own colours, glass, which screen Wayfinder opens on, hints & pop-ups.
 
 **When something is wrong**
 - [Help, troubleshooting & FAQ](Help-troubleshooting-and-FAQ)

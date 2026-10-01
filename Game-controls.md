@@ -2,7 +2,9 @@
 
 **Game controls** lets every app — and every game inside an emulator — have its own buttons. Turn a button into another button, a keyboard key, a mouse click or a Wayfinder action. Make a stick move the mouse. Aim with the gyro. Record macros.
 
-> Game controls needs the **input layer** (Controller → **Input layer**, on by default). If it's off, the page shows a red banner: "The input layer is off, so these changes do nothing right now." — press **Turn it on**.
+> Game controls needs the **input layer** (Controller → More options → **Input layer — where it runs**; see [The controller](The-controller#the-input-layer)). If it's off for this app, the page shows a red banner: "The input layer is off for *app*, so these changes do nothing right now." — press **Turn it on for *app***.
+>
+> With **Only games I set up**, the layer starts in a game as soon as you change something for it here.
 
 Your changes only apply while that app (or game) has the controller. Other apps are not affected.
 
@@ -10,13 +12,14 @@ Your changes only apply while that app (or game) has the controller. Other apps 
 
 **While playing:** press **Home + X**.
 - The page opens on the screen where Wayfinder's Hub lives (the top screen by default — see [Appearance](Appearance)), and the controller goes there.
+- It opens the controls of **the game you're playing**. Inside an emulator, that's the game's own controls, not the whole emulator's (see ["Which game?"](#one-game-its-own-controls-which-game) below).
 - If there's no game on the controller's screen, you see "Game controls: start a game on this screen first".
 
-**To go back to the game:** press **Home + X** again, or **B**, or the **Back to game** button. The controller goes back to the game.
+**To go back to the game:** press **Home + X** again, or **B**, or the **Back to game** button. The controller goes back to the game. (Over an app that isn't a game, the button says **Back to *app***, and the line under the name says "Not this app? Switch".)
 
 **Other ways in:**
 - The **Game controls** tile in the [Quick panel](Quick-panel).
-- Wayfinder → **App profiles** → the app → **Open Game controls ›**.
+- Wayfinder → **Games** → the app → **Open Game controls ›**. Games inside that app with their own controls are listed at the bottom of its window, each one press away.
 
 ## The page
 
@@ -40,10 +43,9 @@ At the top:
 - **Nintendo | Xbox** — the face buttons for this app only. It says "Face buttons: following all apps" until you change it.
 
 At the bottom:
-- **Find by pressing** — press a button on the controller to jump to it.
-- **Chords ›** — two buttons pressed together.
-- **No changes** / **N changes ›** — a list of everything you changed, each with **Remove**.
-- **More ›** — presets, sharing, the Shift button and **Reset all**.
+- **Change a button** — then press a button on the controller ("Press the control you want…"): the drawing jumps to it (a D-pad direction opens its choices at once). Press **A** to open it. While it waits, the pill says **Cancel**.
+- **N changes ›** — only when you changed something: a list of everything you changed, each with **Remove**.
+- **More ›** — chords, presets, sharing, the input layer for this app, whether the controller goes with this game when you move it (**Usual / Goes with it / Stays**), the Shift button and **Reset all**.
 
 ## Change a button
 
@@ -55,7 +57,7 @@ At the bottom:
 | **Controller** | Another button. Press **Listen for a button**, then press the button it should become. Or pick it from the grid: any button, a D-pad direction (↑ Up, ↓ Down, ← Left, → Right), **Android Back** or **Nothing**. Turn on **Several at once** to press up to 4 buttons together (for example Select + Start). |
 | **Keyboard** | Up to 6 keyboard keys, **Together** or **One after another**. Two pages (switch with **L2 / R2**): **Main keyboard** and **Arrows, nav & numpad** (also media and web keys). |
 | **Mouse** | **Left click**, **Right click**, **Middle click**, **Wheel up** or **Wheel down** — for PC games (GameNative) and apps with a cursor. |
-| **Actions** | A Wayfinder action (for example Screenshot, Close this app, Gyro on / off, Louder, Top screen brighter, Home on both screens). |
+| **Actions** | A Wayfinder action (for example Screenshot, Close this app, Gyro on / off, Louder, Top screen brighter, Home on both screens). Also **Swipe up / down / left / right**: a finger swipe across the middle of the controller's screen — handy in apps made for touch. |
 | **Macro** | A recorded sequence of presses (see below). |
 
 3. At the bottom, choose **How it fires**:
@@ -116,7 +118,9 @@ Select the **Gyro** pill in the middle of the drawing and press **A**.
 - **Right stick** — camera in games without a mouse.
 - **Left stick** — steering: left / right only.
 
-**When it works:** **Always** (default), **While holding**, **Toggle with**, **Off while holding**, **Full trigger pull**, **Half trigger pull**. For the button modes, pick the button (L2 by default); for the trigger modes, L2 or R2.
+**When it works:** **Always** (default), **While holding**, **Toggle with**, **Off while holding**, **Full trigger pull**, **Half trigger pull**, **While touching a screen**. For the button modes, pick the button (L2 by default); for the trigger modes, L2 or R2.
+
+**While touching a screen** — the gyro aims only while a finger rests on either screen. For example, rest a thumb on the bottom screen to aim, and lift it to stop.
 
 **How it feels:** **Speed**, **Up / down speed**, **Invert up / down**, **Left / right comes from** (**Turn + tilt** — recommended, **Turn**, **Tilt**), **Steadiness (hand shake)** (**Off**, **Light**, **Strong**), and for the stick modes **Game's stick deadzone**.
 
@@ -142,12 +146,14 @@ A macro that came from a shared file arrives **switched off**. Check its steps, 
 
 ## Chords: two buttons together
 
-**Chords ›** (bottom of the page) — press two buttons at once to get something else (for example L3 + R3 → Select).
+**More › → Chords ›** (at the top of More) — press two buttons at once to get something else (for example L3 + R3 → Select).
 
 1. Press **+ New chord: press two buttons**, then press the two buttons.
 2. Pick what they do: a button, a D-pad direction, or **Or a Wayfinder action**.
 
 Those two buttons wait a moment (60 ms) before reaching the game; the others don't. You can have up to **4 chords**.
+
+**‹ Back** (or **B**) goes back to **More**.
 
 ## The Shift button (hold to give every button a second job)
 
@@ -167,6 +173,8 @@ While you hold the Shift button, nothing reaches the game, and every button can 
 - **Emulator menu** (PPSSPP, Dolphin, melonDS, Azahar / Citra / Lime3DS, Lemuroid) — **Hold Select + Start: the emulator's menu**.
 - **Copy from another app** — copy the controls of an app you already set up.
 
+**‹ Back** (or **B**) goes back to **More**.
+
 ## One game, its own controls ("Which game?")
 
 Inside an emulator, each game can have its own controls (for example Mario Kart and Zelda in the same Dolphin).
@@ -174,10 +182,14 @@ Inside an emulator, each game can have its own controls (for example Mario Kart 
 **How to give a game its own controls**
 1. Start the game.
 2. Press **Home + X**.
-3. Press the name at the top (**▾**) to open **Which game?**.
-4. Press **+ Controls just for *game* (playing now — starts as a copy)**.
 
-Now the page shows "*app* · this game only". The game's own controls are used while that game runs; otherwise the app's controls are used.
+That's all. When Wayfinder knows which game is running, **Home + X** opens that game's own controls: the page shows "*app* · this game only". They start as a **copy** of the emulator's controls. If you close the page without changing anything, the copy is dropped again.
+
+If the game was just started and isn't known yet, the page opens on the emulator's controls, and switches to the game if Wayfinder finds it within about 3 seconds.
+
+You can also do it by hand: press the name at the top (**▾**) to open **Which game?**, then **+ Controls just for *game* (playing now — starts as a copy)**.
+
+The game's own controls are used while that game runs; otherwise the app's controls are used.
 
 In **Which game?** you also see **"*app* — all its games"**, the games that already have their own controls (each with **Delete**), the apps on the screens, and **All apps…**.
 
@@ -186,7 +198,7 @@ Wayfinder finds the running game by itself: RetroArch, GameNative, the game file
 ## Performance & lights for one app or game
 
 **Performance ›** (top of the page) — for this app, or for this game only:
-- **Performance** — Usual / Standard / Medium / High
+- **Performance** — Usual / Standard / Medium / High. With ClusterTune or Pulse installed, this panel says so and leaves performance (and with Pulse, fan and refresh rate) to them — see [ClusterTune, Pulse and other apps](App-profiles#clustertune-pulse-and-other-apps).
 - **Fan** — Usual / Off / Quiet / Smart / Sports / Custom
 - **Refresh rate** — Usual / 60 Hz / 120 Hz
 - **Bottom screen while … is on top** — Usual / Keep on / Off
@@ -195,11 +207,20 @@ Wayfinder finds the running game by itself: RetroArch, GameNative, the game file
 
 For a game, **Usual** means what its app uses. Your own settings come back when you stop playing.
 
+## The input layer for this app
+
+**More › → Input layer for *app*** — **Automatic**, **On** or **Off**:
+- **Automatic** — what the Controller page says (**Everywhere**, **Only games I set up** or **Nowhere**).
+- **On** — the layer runs for this app, whatever the setting for other apps.
+- **Off** — this app gets the Thor's own controller. For games that don't react to the copy. These controls then do nothing there.
+
+The same choice is on [the Games page](App-profiles). See [The controller → The input layer](The-controller#the-input-layer).
+
 ## Share and import controls
 
 **Share:** **More › → Share these controls ›** → **Save to Download / Wayfinder** or **Send with another app…**. Only the controller mapping goes in the file — never Wayfinder's combos.
 
-**Import:** Wayfinder → **App profiles** → **Import controls**, then pick the file. You see what it contains before anything is saved; press **Use these controls**.
+**Import:** Wayfinder → **Games** → **Import controls**, then pick the file. You see what it contains before anything is saved; press **Use these controls**.
 
 For safety, shared files only carry controller mappings: Wayfinder actions and system keys are removed, and macros arrive **switched off** until you turn them on.
 
@@ -211,8 +232,8 @@ For safety, shared files only carry controller mappings: Wayfinder actions and s
 ## Good to know
 
 - While Wayfinder's keyboard is open, the controller types: the app's Game controls pause until it closes.
-- Face buttons for **all** apps are on the Controller page (see [The controller](The-controller)).
+- Face buttons for **all** apps are on the Controller page, under **More options** (see [The controller](The-controller#face-buttons-and-button-names)).
 
 ## See also
-- [App profiles](App-profiles) — the other per-app settings.
+- [The Games page](App-profiles) — the other per-app settings.
 - [Keyboard & mouse](Keyboard-and-mouse) — keys and a trackpad on the other screen.

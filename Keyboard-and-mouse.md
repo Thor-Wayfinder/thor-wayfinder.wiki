@@ -16,6 +16,8 @@ The deck opens on the screen **without** the game (the other screen from the one
 
 With only one screen, it can't open: "Keyboard & mouse needs the second screen".
 
+If you turned **Keyboard & mouse** off in **More → Features**, its combo and its Quick panel tile are off until you turn it back on (see [Features & simple setup](Features-and-simple-setup)).
+
 At the bottom of the deck:
 - **Sending to: *app*** — where the keys go.
 - **Clipboard** (the clipboard icon) — your last copied texts, to type into the game (see [below](#the-clipboard-button)).
@@ -43,17 +45,22 @@ Tabs at the top switch pads (only the open one shows its name):
 
 ### The trackpad
 
+The trackpad has three modes. The mode button under the pad (on the left) shows the one you're in; each press moves to the next: **Mouse** → **Touch** → **Direct** → **Mouse**.
+
+**Mouse mode** — a real mouse pointer for the game:
 - **Tap** = left click.
 - **Two fingers:** tap = right click, drag = scroll.
 - **Hold, then move** = drag.
 - Buttons: **Left**, **Middle**, **Right**.
 - **Stick mouse: on / off** — AYN's own mouse mode: once on, click L3 or R3 and that stick moves a pointer. If the deck turned it on, closing the deck turns it off again.
 
-**Touch mode** — for games that ignore a mouse. Switch the **Mouse / Touch** tab to **Touch**:
+**Touch mode** — for games that ignore a mouse (the mouse buttons are hidden):
 - A pointer appears on the game's screen. Move your finger on the trackpad to move it.
 - **Tap** = a finger tap where the pointer is.
 - **Hold, then move** = a finger drag there.
 - **Two fingers** = a swipe.
+
+**Direct mode** — the trackpad *is* the game's screen: "Where you touch here = where the finger lands there". Touch, drag and swipe with one finger, and the same happens at the same place on the game's screen. Handy for swipes: menus, pages, videos like YouTube Shorts.
 
 Wayfinder remembers which mode you used.
 
@@ -67,7 +74,7 @@ Press the **clipboard icon** at the bottom of the deck: a row opens with your **
 
 ### The right pad for each app
 
-In Wayfinder → **Keyboard**, under **Keyboard & mouse for games**:
+In Wayfinder → **Keyboard** → **More options**, under **Keyboard & mouse for games**:
 
 **Pick the pad for each app** (on by default) — "RetroArch gets the emulator keys, video apps the video pad, streaming apps the trackpad… Your own choice in an app is remembered". If you turn it off, the deck always opens on the last pad you used.
 
@@ -75,7 +82,7 @@ In Wayfinder → **Keyboard**, under **Keyboard & mouse for games**:
 
 Make buttons that type a text or press a key combo (for example **Ctrl+Z**, **F5** for a quick save, **Alt+Enter**).
 
-1. Go to Wayfinder → **Keyboard** → **Your own buttons (the "My pad" page of Keyboard & mouse)**.
+1. Go to Wayfinder → **Keyboard** → **More options** → **Your own buttons (the "My pad" page of Keyboard & mouse)**.
 2. Choose **Types text** or **Presses keys**.
 3. Fill in the **Button name**, and the text or the keys (like "Ctrl+S" or "F5").
 4. Press **Add**.
@@ -90,7 +97,9 @@ A keyboard you can use by touch **or with the controller**. When you type in a t
 
 ### Turn it on
 
-Go to Wayfinder → **Keyboard**. The big button at the top shows what to do:
+Go to Wayfinder → **Keyboard**. The page shows the main settings first: this button, **Where it opens**, **The D-pad picks the keys** and your languages. The controller help and the Keyboard & mouse settings (your own buttons, the pad for each app) are behind **More options**.
+
+The big button at the top shows what to do:
 - **Turn on Wayfinder Keyboard** — one press; your old keyboard stays available.
 - **Use Wayfinder Keyboard** — one press to make it the keyboard in use.
 - **Wayfinder Keyboard is on** — press it to switch keyboards.
@@ -102,6 +111,10 @@ The welcome tour can also set it up for you.
 **Where it opens:**
 - **Bottom screen** (default) — with a text box on the top screen, the keyboard fills the bottom screen, so the game keeps the whole top one. A strip shows the text around the cursor.
 - **Same screen** — always at the bottom of the screen you're typing on, like a phone.
+
+**The thin strip on the top screen:** while you type on the bottom screen, a thin strip stays at the bottom of the top screen. It says "⌨ Typing on the bottom screen — ↵ or B when done". Some games (for example Tomodachi Life in the Eden emulator) check whether a keyboard is open: the strip keeps them waiting while you type.
+
+**↵ (Enter)** works as usual: it sends Enter, or the text box's own action. In this mode, after an action key — **Done**, **Go**, **Search** or **Send** — the keyboard also closes by itself. After **Next**, or a new line, it stays open. **B** closes it at any time.
 
 ### Type with the controller
 
@@ -121,7 +134,7 @@ The welcome tour can also set it up for you.
 
 **The D-pad picks the keys** (off by default): turn it on if you prefer the D-pad to move between keys. Then the left stick moves the text cursor.
 
-The same help is on the keyboard itself: the **?** key, or click the left stick.
+The same help is on the keyboard itself: the **?** key, or click the left stick. It's also on the Keyboard page, under **More options**.
 
 The first time the keyboard opens on the other screen, a short tip shows these buttons.
 
@@ -154,7 +167,7 @@ How the list is kept:
 
 17 languages: English (US), Français (Canada), Français (AZERTY), Español, Português, Deutsch (QWERTZ), Italiano, Svenska / Suomi, Norsk, Dansk, Polski, Türkçe, Русский, Українська, Ελληνικά, العربية, עברית.
 
-Turn languages on or off in Wayfinder → **Keyboard** → **Languages**. The globe key (or **Select**) switches between the ones that are on.
+Wayfinder → **Keyboard** shows **your languages** (the ones that are on). Press one to turn it off. To add one, press **Add a language**: the other languages appear — press one to turn it on. The globe key (or **Select**) switches between the ones that are on.
 
 ### Passwords
 

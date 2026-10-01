@@ -10,11 +10,11 @@ All the combos below are the **defaults**. You can change every one of them (see
 
 - If only one screen has an app, that app **moves** to the other screen. The screen it left goes back to its home screen.
 - If both screens have an app, the two apps **swap** places.
-- The app keeps running and keeps its place. It is not restarted. (Except Firefox and browsers built on it: they **reopen** on the other screen and your tabs come back — see [App profiles](App-profiles#when-it-moves-to-the-other-screen-firefox).)
+- The app keeps running and keeps its place. It is not restarted. (Except Firefox and browsers built on it: they **reopen** on the other screen and your tabs come back — see [the Games page](App-profiles#when-it-moves-to-the-other-screen-firefox).)
 
 You can also use the **Move / swap apps** tile in the [Quick panel](Quick-panel).
 
-**The glass slide:** when an app moves, a short glass animation plays. You can turn it off in **Screens & power → Animate apps moving between screens** (on by default).
+**The glass slide:** when an app moves, a short glass animation plays. You can turn it off in **Screens → More options → Animate apps moving between screens** (on by default).
 
 **Good to know**
 - Most apps move fine. A few heavy or unusual apps may restart or refuse to move.
@@ -27,9 +27,10 @@ You can also use the **Move / swap apps** tile in the [Quick panel](Quick-panel)
 You can choose the screen an app always opens on.
 
 **How to make an app always open on the bottom screen**
-1. Open Wayfinder → **App profiles**.
+1. Open Wayfinder → **Games**.
 2. Pick the app.
-3. Under **Opens on**, choose **Bottom** (or **Top**). The default is **Any screen**.
+3. If you don't see **Opens on**, press **Change something for *app*** at the bottom of the window.
+4. Under **Opens on**, choose **Bottom** (or **Top**). The default is **Any screen**.
 
 When that app opens on the other screen, Wayfinder moves it to its screen. If you move it yourself while it's open, it stays where you put it. The next time you open it (once it's no longer on either screen), it goes back to its **Opens on** screen.
 
@@ -40,7 +41,7 @@ A combo that opens an app can also choose its screen: see [The controller → Op
 An app pair opens two apps at once, each on its own screen (for example a game on top and a guide or chat below).
 
 **How to make a pair from a list**
-1. Open Wayfinder → **Quick panel** → **App pairs**.
+1. Open Wayfinder → **Quick panel** → **More options** → **App pairs**. (No Quick panel card on the Hub? That happens when the AYN button opens AYN's drawer. Use **Search settings & features** and type "pairs".)
 2. Press **New pair**.
 3. Pick an app in the **▲ Top screen** list and one in the **▼ Bottom screen** list. (You can pick "Leave that screen as is" for one side.)
 4. Press **Save pair**.
@@ -52,6 +53,7 @@ An app pair opens two apps at once, each on its own screen (for example a game o
 
 **How to open a pair**
 - From any app: **AYN button** → **App pairs** tile → pick the pair. (If the tile isn't there, add it with **Arrange** — see [Quick panel](Quick-panel).)
+- With its own tile: in the Quick panel's **Arrange**, **Add — a tile that opens…** → **+ An app pair**. One press opens that pair (see [Quick panel](Quick-panel#tiles-that-open-an-app-a-pair-or-a-page)).
 - From the **App pairs** page: press the pair.
 - With a combo: see "Open with a combo" in [The controller](The-controller).
 
@@ -76,7 +78,7 @@ On the **App pairs** page: **Put my screens back after a restart** — "After th
 | Start | Go to the home screen |
 | B (or Back) | Go back to the app you came from |
 
-For a few seconds, a hint shows these buttons. You can change it in **Controller → Recent apps — the controller hint**:
+For a few seconds, a hint shows these buttons. You can change it in **More → Hints & pop-ups → Recent apps — the controller hint**:
 - **Words** (default) — one line of words: what each button does (browse, open, close, close all, home, back).
 - **Symbols** — the shortest version: one slim line of symbols (↗ open · ✕ close · ⌂ home · ↩ back).
 - **Off** — no hint. The buttons still work.
@@ -97,9 +99,17 @@ You can also use:
 **Close this app** closes the app on the screen that has the controller, and goes home on that screen — without Android's multitask view. It never closes Wayfinder or the home screen app.
 
 It has **no combo by default**. To use it:
-- give it a combo in **Controller → Combos**, or
+- give it a combo in **Controller → Combos** (**+ Add a combo**), or
 - give it to the AYN button (tap or hold), or
 - put it on a game button in [Game controls](Game-controls) (**Actions** tab).
+
+### Close the other screen's app
+
+**Close the other screen's app** does the same for the **other** screen: it closes the app on the screen the controller isn't on, and goes home there. For example, you play on top and close the app below without moving the controller.
+
+It has **no combo by default** either. Give it one the same way as **Close this app**.
+
+If there's nothing to close on that screen, Wayfinder says "Nothing to close on this screen".
 
 ## Home goes home on the right screen
 
@@ -114,23 +124,25 @@ Three more actions send a chosen screen home, whichever screen has the controlle
 - **Home on the bottom screen** — the bottom screen goes to its home screen.
 - **Home on both screens** — both screens go to their home screens.
 
-They have **no combo by default**. Put them on a combo (**Controller → Combos**), on the AYN button (tap or hold), or on a game button in [Game controls](Game-controls) (**Actions** tab, for example on a **Long press**).
+A fourth one, **Home on the controller's screen**, does what a Home press does: home on the screen the controller works. It's handy on another combo or button, for example the AYN button.
+
+They have **no combo by default**. Put them on a combo (**Controller → Combos → + Add a combo**), on the AYN button (tap or hold), or on a game button in [Game controls](Game-controls) (**Actions** tab, for example on a **Long press**).
 
 ### How to: set up your two screens like a dual-screen launcher
 
 A few settings give you one-press control of both screens:
 
-1. **Home on both screens with a double-tap of Home:** go to **Controller → Combos — Home, Back and the AYN button**, press **A** on **Home on both screens**, press **Home** once, choose **Double-tap**, then **Save**. A single Home press still goes home on the controller's screen (it now waits a tiny moment, in case a second tap comes).
+1. **Home on both screens with a double-tap of Home:** go to **Controller → Combos — Home, Back and the AYN button**, press **+ Add a combo**, pick **Home on both screens**, press **Home** once, choose **Double-tap**, then **Save**. A single Home press still goes home on the controller's screen (it now waits a tiny moment, in case a second tap comes).
 2. **Home on the bottom screen with a triple-tap of Home:** same steps with **Home on the bottom screen** and **Triple-tap**. Or give it to the AYN button's hold: at the top of the Combos page, **AYN button — hold** → **Home on the bottom screen**.
-3. **Each app on its own screen:** in **App profiles**, set **Opens on** for the apps you always want on top or at the bottom (see ["Opens on"](#opens-on-each-app-on-its-own-screen) above).
+3. **Each app on its own screen:** in **Games**, set **Opens on** for the apps you always want on top or at the bottom (see ["Opens on"](#opens-on-each-app-on-its-own-screen) above).
 4. **Your favourite apps on a combo:** at the bottom of the Combos page, **+ An app** opens an app with a combo, on the screen you choose (**Opens on**: the controller's screen, the top screen or the bottom screen). See [The controller](The-controller#open-an-app-a-pair-or-a-page-with-a-combo).
 5. **Two apps at once:** save an [app pair](#app-pairs-two-apps-one-press) and open it from the Quick panel or with a combo.
 
 ## If Recent apps doesn't open
 
-If double-tapping Back does nothing, Android may think the Thor's first setup isn't finished (a system reset can cause this). Wayfinder then shows a button **Recent apps can't open** on the Hub and in Help & status. Press it to fix it in one press.
+If double-tapping Back does nothing, Android may think the Thor's first setup isn't finished (a system reset can cause this). Wayfinder then shows a button **Recent apps can't open** on the Hub and in **More → Help & status**. Press it to fix it in one press.
 
 ## See also
 - [The controller](The-controller) — change these combos.
 - [Screens, brightness & sound](Screens-brightness-and-sound) — turn the bottom screen off.
-- [App profiles](App-profiles) — per-app settings.
+- [The Games page](App-profiles) — per-app settings.

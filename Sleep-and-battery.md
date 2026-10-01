@@ -2,7 +2,7 @@
 
 Wayfinder can make the Thor use less battery while it sleeps, keep it asleep in its case, and tell you how much battery it really loses in standby.
 
-Open Wayfinder → **Screens & power** → **Sleep & standby** ("Less drain while the screen is off, and a Thor that stays asleep in its case").
+Open Wayfinder → **Battery** → **Sleep & standby** ("Less drain while the screen is off, and a Thor that stays asleep in its case"). The row shows **On**, **Lid guard only** or **Off**.
 
 ## Sleep actions
 
@@ -55,15 +55,34 @@ The action **Sleep** puts the Thor to sleep — both screens off, like a press o
 
 The opposite: **Stay awake** keeps the screens on. See [Screens, brightness & sound](Screens-brightness-and-sound#stay-awake).
 
+## The Battery page
+
+Wayfinder → **Battery** (on the Hub) gathers what makes the battery last:
+- **Now** — what the Thor draws right now (watts), the time left at that rate (on battery), and the CPU's top speed in force ("limited by ClusterTune" when it is). Most of the battery goes to the screens: brightness saves the most.
+- **Charging** — the two switches below.
+- **Sleep & standby** — this page.
+
+## Charging: 80 % limit and direct power
+
+Two of AYN's own charging settings, on **Battery → Charging**. Each says what the charger does **right now**:
+- **Stop charging at 80 %** — charging stops at 80 %: the battery wears out more slowly. It doesn't bring a fuller battery down: plugged in at 100 %, it stays at 100 % until you use it ("100 % now: it won't charge more…"). The Hub's status line then says "80 % limit" instead of "charging".
+- **Direct power when plugged in** — plugged in, the Thor runs from the charger and the battery rests (cooler, and kinder to it in long sessions).
+
+Wayfinder checks that AYN's system applied the switch, and applies it itself if not.
+
 ## Battery tiles in the Quick panel
 
-- **Direct power** — when plugged in, runs the Thor straight from the charger instead of charging the battery (cooler, and kinder to the battery in long sessions).
-- **80 % limit** — stops charging at 80 %, so the battery wears out more slowly.
+- **Direct power** — the same setting as **Direct power when plugged in** above.
+- **80 % limit** — the same setting as **Stop charging at 80 %** above.
 - **Battery saver** — Android's battery saver (not while charging).
 
 ## Needs the Thor's system service
 
 Sleep actions and the lid guard use the Thor's own system service, and need Wayfinder's service running. If they do nothing, see [Help, troubleshooting & FAQ](Help-troubleshooting-and-FAQ).
+
+## Credit: SleepManager
+
+The ideas behind Sleep & standby come from [SleepManager](https://github.com/Baggio94/SleepManager), by Baggio94 — the community's sleep app for the Thor: closed-lid protection, false-wake handling, the dock, turning Wi-Fi, Bluetooth, Tailscale, Syncthing and JamesDSP off while asleep, the conditions and delays, putting back only what was on, and the standby statistics. Thank you! Wayfinder's version is written from scratch: no SleepManager code was copied. If you want a dedicated sleep app, SleepManager does all this and more — and if it's installed, Wayfinder keeps its own sleep features off unless you turn them on.
 
 ## See also
 - [Screens, brightness & sound](Screens-brightness-and-sound) — turn the bottom screen off, frame-rate counter with battery.

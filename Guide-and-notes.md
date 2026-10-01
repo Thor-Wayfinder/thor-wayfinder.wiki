@@ -16,8 +16,8 @@ Apart from the once-a-day update check and the Ko-fi link, this is the only part
 A full page with two tabs, **Guide** and **Notes**. On the Guide tab: **‹** (go back a page) and **📌 Pin** (keep this page for this game; press again to unpin). **✕** closes it.
 
 Open it from:
-- Wayfinder → **App profiles** → the app → **Guide & notes on the bottom screen** → **Open now ›**.
-- **Automatically:** in App profiles, set **Guide & notes on the bottom screen** to **Guide & notes**. Then, when that app comes to the top screen and the bottom screen is free (on its home screen, and not turned off), the guide opens there by itself.
+- Wayfinder → **Games** → the app → **Guide & notes on the bottom screen** → **Open now ›**. (If you don't see it, press **Change something for *app***.)
+- **Automatically:** on the Games page, set **Guide & notes on the bottom screen** to **Guide & notes**. Then, when that app comes to the top screen and the bottom screen is free (on its home screen, and not turned off), the guide opens there by itself.
 
 ### 2. The Guide tab of Keyboard & mouse
 
@@ -42,7 +42,13 @@ When you pin a page, Wayfinder saves a copy of it. With no connection (or if the
 
 If a page can't load, you see "The guide page couldn't load" with **Retry**. Check the Thor's Wi-Fi — some networks need you to sign in on a login page first.
 
+## Fewer ads
+
+The guide doesn't load well-known ad and tracking networks (about 75 of them). Most ads simply don't appear, and the page itself still loads. This works everywhere the guide shows (the full page, the action and the Keyboard & mouse tab). There's nothing to set.
+
+A site's own banners, and ads from a network that isn't on the list, can still show.
+
 ## See also
 - [Keyboard & mouse](Keyboard-and-mouse)
-- [App profiles](App-profiles)
+- [The Games page](App-profiles)
 - [Privacy & permissions](Privacy-and-permissions)
