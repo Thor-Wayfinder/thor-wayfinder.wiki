@@ -23,7 +23,7 @@ In the Quick panel you see the **Both** slider; press the arrow next to it to sh
 
 **Screens → More options → Colour**, from 50 % to 130 %. The Thor's screens are very vivid out of the box; 80–90 % looks more natural. **100 % = as shipped.**
 
-The Thor keeps this colour level by itself, even after a restart or without Wayfinder. To undo it, set it back to **100 %** here (see [What Wayfinder changes that outlasts it](Help-troubleshooting-and-FAQ#what-wayfinder-changes-that-outlasts-it-and-how-to-reset-it)).
+The Thor keeps this colour level by itself, even after a restart or without Wayfinder. (On some Thors the system puts its own level back at a restart: Wayfinder then sets yours again within a minute of starting.) To undo it, set it back to **100 %** here (see [What Wayfinder changes that outlasts it](Help-troubleshooting-and-FAQ#what-wayfinder-changes-that-outlasts-it-and-how-to-reset-it)).
 
 ## Turn the bottom screen off
 
