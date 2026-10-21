@@ -57,4 +57,4 @@ Button letters (A, B, X, Y) in this wiki are the letters printed on the Thor. If
 
 Download it for free from the [Releases page](https://github.com/Thor-Wayfinder/thor-wayfinder/releases/latest). Then follow [Getting started](Getting-started).
 
-Questions, bug reports and ideas: [open an issue on GitHub](https://github.com/Thor-Wayfinder/thor-wayfinder/issues).
+Bug reports: [open an issue on GitHub](https://github.com/Thor-Wayfinder/thor-wayfinder/issues). Ideas and questions: [GitHub Discussions](https://github.com/Thor-Wayfinder/thor-wayfinder/discussions).

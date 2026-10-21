@@ -27,6 +27,6 @@
 - [Privacy & permissions](Privacy-and-permissions)
 
 ---
-[Download Wayfinder](https://github.com/Thor-Wayfinder/thor-wayfinder/releases/latest) · [Report a bug](https://github.com/Thor-Wayfinder/thor-wayfinder/issues)
+[Download Wayfinder](https://github.com/Thor-Wayfinder/thor-wayfinder/releases/latest) · [Report a bug](https://github.com/Thor-Wayfinder/thor-wayfinder/issues) · [Suggest an idea](https://github.com/Thor-Wayfinder/thor-wayfinder/discussions/categories/ideas)
 
 <sub>This wiki is written with AI help and checked against the app.</sub>

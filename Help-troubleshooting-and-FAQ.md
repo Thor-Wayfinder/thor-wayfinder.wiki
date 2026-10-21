@@ -211,7 +211,7 @@ A full restore replaces everything and restarts Wayfinder.
 
 ## Report a bug
 
-Bug reports and ideas are welcome as **issues on GitHub**: <https://github.com/Thor-Wayfinder/thor-wayfinder/issues>
+Bug reports are welcome as **issues on GitHub**: <https://github.com/Thor-Wayfinder/thor-wayfinder/issues>. Ideas and questions go in [Discussions](https://github.com/Thor-Wayfinder/thor-wayfinder/discussions).
 
 To help, please include:
 1. Your **Wayfinder version** (at the bottom of **More → Help & status**).
