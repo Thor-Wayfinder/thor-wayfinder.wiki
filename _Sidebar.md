@@ -3,6 +3,7 @@
 **Start**
 - [Getting started](Getting-started)
 - [Features & simple setup](Features-and-simple-setup)
+- [1.5 beta](1.5-beta) (pre-release)
 
 **Everyday**
 - [Two screens](Two-screens)
