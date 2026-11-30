@@ -4,6 +4,7 @@
 - [Getting started](Getting-started)
 - [Features & simple setup](Features-and-simple-setup)
 - [1.5 beta](1.5-beta) (pre-release)
+- [Where things moved](Where-things-moved) (in the beta)
 
 **Everyday**
 - [Two screens](Two-screens)

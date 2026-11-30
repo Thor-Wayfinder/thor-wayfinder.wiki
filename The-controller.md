@@ -290,6 +290,8 @@ This deadzone applies to every game that doesn't have its own stick settings in 
 
 Bluetooth and USB controllers work alongside the Thor's controller. Wayfinder's input layer only takes over the Thor's own controls.
 
+In the [1.5 beta](1.5-beta#plugging-in-a-controller), Wayfinder reads these controllers itself and gives each one its own player place in games. **Keep a player's place** (Controller › Settings for every controller) sets how long a controller that goes off keeps that place: 30 minutes (the default), until the game closes, or not at all. See [Keep a player's place](1.5-beta#keep-a-players-place).
+
 ## See also
 - [Game controls](Game-controls) — a game's own buttons (Home + X).
 - [Quick panel](Quick-panel) — the AYN button's panel.
