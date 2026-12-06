@@ -1,6 +1,117 @@
 # Where things moved
 
-> This page is about the **1.5 beta**. The rest of this wiki still describes **1.4.1**. See [1.5 beta](1.5-beta).
+Coming from **1.4.1**? Some settings moved or got a clearer name in 1.5. **Nothing you set was reset.** If you can't find something, the search on Wayfinder's home finds it by name.
+
+The tables below go from 1.4.1 straight to 1.5. Further down, the same changes are listed beta by beta, for anyone who followed the betas.
+
+## Controller
+
+| In 1.4.1 | In 1.5 |
+|---|---|
+| Controller → Test the controller | Controller → The Thor → **Test it** (each controller has its own) |
+| Controller → Which screen the controller works on | Controller → **Which screen has the controller** |
+| … → Stays where sent | **Stays where you send it** |
+| … → Goes with a game you move | **Follows a game you move** |
+| Controller → More options → Face buttons | Controller → **The Thor** → Face buttons |
+| Controller → More options → Button names | Controller → The Thor → More options → **Names as printed** (otherwise the names follow the face buttons) |
+| Controller → More options → Home needs two presses | Controller → The Thor → More options → **Home needs two presses** |
+| Controller → More options → Input layer (where it runs) | Controller → **Where Game controls work** |
+| … → Only games I set up | **Games you set up** |
+| Controller → Combos (Home, Back and the AYN button) | Controller → **Combos** |
+| Combos → the list "Your combos" | Combos → **Home and Back combos** |
+| Quick panel → AYN button tap, hold | Controller → Combos → **AYN button** (tap, hold, and a new double tap) |
+| Combos → Mouse mode (AYN) | **AYN's mouse mode** (the new **Mouse mode** is Wayfinder's own) |
+
+## Games and Game controls
+
+| In 1.4.1 | In 1.5 |
+|---|---|
+| Games → *the app* → a window with "Change something for *app*" | Games → *the app*: its page opens, **Game controls** first, its own settings below |
+| Games → *the app* → Input layer | In the game: **Home + X** → **Game settings** → **Game controls in this app** (Usual, On, Off) |
+| Games → *the app* → Performance, Fan, Refresh rate, Bottom screen while it's on top, frame-rate counter | Game controls → **Performance** |
+| Games → *the app* → When it moves to the other screen | Games → *the app* → More options → **When the app moves** |
+| Games → *the app* → Back button | Games → *the app* → More options → **Back button** |
+| Games → *the app* → Wayfinder combos: Normal, Edit › | **Usual**, **Edit its combos** |
+| A tile that says "Default" | **Not set up** |
+| "N game profiles" on an emulator's tile | **N games set up** |
+| Game controls → More | Game controls → **Game settings** |
+| Game controls → D-pad → Swap with the left stick | Game controls → D-pad → **The whole D-pad**: As usual, Swapped, Also the stick |
+
+## Screens, sound and the look
+
+| In 1.4.1 | In 1.5 |
+|---|---|
+| Quick panel → More options → App pairs | Screens → **App pairs** |
+| App pairs → Put my screens back after a restart | Screens → More options → **Screens back after a restart** |
+| Screens → Turn it off with 3 fingers | Screens → **Off with 3 fingers** (Never, Tap, Swipe down) |
+| Screens → Turn it off when unused | Screens → **Off when unused** (Never, 15 s, 30 s, 1 min, 2 min) |
+| Screens → Wake it with a double tap | Screens → **Wake with a double tap** |
+| Screens → More options → Screenshots | Screens → **Screenshots** |
+| Screens → More options → Animate apps moving between screens | More → Appearance → **Animate apps moving between screens** |
+| More → Appearance → Hub screen | Screens → More options → **Where Wayfinder opens** |
+| More → Hints & pop-ups → "Your controls" on the other screen | Screens → More options → Where Wayfinder opens → **Top, combos below** (the sheet is now called **Your combos**) |
+| More → Appearance → Your own colours (a switch) | More → Appearance → Theme → **Your colours** |
+| More → Appearance → Glass backdrop: Your background | More → Appearance → Style → Glass backdrop: **What's behind** |
+| More → Appearance → See-through glass, Light refraction | More → Appearance → **Style** (shown with Glass) |
+
+## Quick panel
+
+| In 1.4.1 | In 1.5 |
+|---|---|
+| The switch "The AYN button opens the quick panel" | Quick panel → **AYN button opens the panel** (More → Features → **Quick panel** takes you there) |
+| Quick panel → More options → The panel takes the controller | Quick panel → **The panel takes the controller** |
+| The card "Now playing" | **This app's settings** |
+| The **Mouse mode** tile (AYN's) | **Mouse mode** is now Wayfinder's own; AYN's has its own tile, **AYN's mouse mode** |
+| Tiles: Close background, Speaker fix, Light settings, Stick lights, Airplane, Invert colours, L2 / R2, 80 % limit | **Close background apps**, **Speaker sound fix**, **Stick lights**, **Lights on/off**, **Airplane mode**, **Colour inversion**, **L2 / R2 mode**, **80 % charge limit** |
+
+## Keyboard
+
+| In 1.4.1 | In 1.5 |
+|---|---|
+| Keyboard → More options → Keyboard & mouse for games | Keyboard → **Keyboard & mouse for games** (press it to open) |
+| … → Pick the pad for each app | **Each app's pad** |
+| Keyboard → More options → Your own buttons | Keyboard → Keyboard & mouse for games → **My pad** |
+| The keyboard's **?** key | the **Buttons** key (a gamepad), or click the left stick |
+| Keyboard & mouse → Give the controller to the game | Keyboard & mouse → **Use the controller here** (a switch) |
+
+## Your Thor
+
+| In 1.4.1 | In 1.5 |
+|---|---|
+| Stick lights → AYN default | **AYN's own** |
+| Sleep & standby → the four "Only…" conditions, What it did | Sleep & standby → **More options** |
+| Sleep & standby → Only at these hours: Always | **Any time** |
+| Keep it asleep with the lid closed · Pause music and videos when the lid closes · Sleep when the external display disconnects | **Stay asleep, lid closed** · **Lid closed: pause media** · **Sleep when undocked** |
+
+## Help & status
+
+| In 1.4.1 | In 1.5 |
+|---|---|
+| Setup, and System access lower down | **Status**, at the top |
+| Screens right now | the status strip on Wayfinder's home (**On the screens**) |
+| If something's wrong → The bottom screen stays black (touch still works): Fix now | If something's wrong → **Bottom screen stays black** → **Turn it back on** |
+| If something's wrong → the questions, one under another | If something's wrong → **Questions and fixes** (press it to open the list) |
+| Take the tour and Support Wayfinder at the top; Check for updates and Open-source licenses at the bottom | **About**, near the end of the page |
+| (new in 1.5) | If something's wrong → **Screen log** |
+| (new in 1.5) Clear the Guide's site data, Remove the offline copies | About → **Guide & notes data** |
+
+## Since 1.5-beta3
+
+Had the last beta? What moved or got a new name in 1.5 since 1.5-beta3:
+
+| In 1.5-beta3 | In 1.5 |
+|---|---|
+| Combos → **Mouse mode (AYN)** | **AYN's mouse mode** |
+| Quick panel → the **Mouse mode** tile (AYN's) | **Mouse mode** is now Wayfinder's own. AYN's has its own tile, **AYN's mouse mode** (add it with **Arrange**). A combo you set to AYN's mouse mode stays AYN's. |
+
+New places in 1.5 since 1.5-beta3:
+- **Keyboard → Swipe to type** and **Block offensive words** (both on).
+- **Keyboard → Add a language → 한국어 (두벌식)**.
+- **Stick lights → Alerts → Blink on low battery** (on, at 15 %).
+- **Sound → Headphones & Bluetooth EQ → Import…**, under the curve.
+- **Appearance → Button colours → Your own → Other buttons**.
+- Quick panel → **Arrange** → a **ClusterTune** tile (with ClusterTune installed).
+- Game controls → a button → **Button** → **Guide (Xbox / PS)**.
 
 ## In 1.5-beta3
 
@@ -153,7 +264,7 @@ Game controls was redrawn. Every setting is still there, with the same values.
 
 ## Earlier in the beta (1.5-beta1 and 1.5-beta2)
 
-The other pages of this wiki use the 1.4.1 names. In the beta:
+What moved in those two betas:
 
 | In 1.4.1 | In the beta |
 |---|---|
@@ -170,5 +281,5 @@ The other pages of this wiki use the 1.4.1 names. In the beta:
 | App pairs → Put my screens back after a restart | **Screens → Screens back after a restart** (in beta3 under More options) |
 
 ## See also
-- [1.5 beta](1.5-beta): what the beta adds.
 - [Help, troubleshooting & FAQ](Help-troubleshooting-and-FAQ)
+- [Bluetooth and USB controllers](Bluetooth-and-USB-controllers): new in 1.5.

@@ -1,37 +1,38 @@
 # Keyboard & mouse (Home + Y) and the Wayfinder Keyboard
 
-Wayfinder has two ways to type and click:
+Wayfinder has three ways to type and click:
 
-1. **Keyboard & mouse** — a deck of keys, a trackpad and handy pads, on the **other** screen, for the game you're playing. Open it with **Home + Y**.
-2. **Wayfinder Keyboard** — a real Android keyboard you can type with **using the controller**. It opens when you tap a text box.
+1. **Keyboard & mouse**: a deck of keys, a trackpad and handy pads, on the **other** screen, for the game you're playing. Open it with **Home + Y**.
+2. **Wayfinder Keyboard**: a real Android keyboard you can type with **using the controller**, or by swiping a finger. It opens when you tap a text box.
+3. **Mouse mode**: a mouse pointer that any controller moves, in every app (see [below](#mouse-mode-a-pointer-any-controller-moves)).
 
 ## Keyboard & mouse (the deck)
 
 ### Open and close it
 
-- Press **Home + Y** (default combo), or use the **Keyboard & mouse** tile in the [Quick panel](Quick-panel).
+- Press **Home + Y** (default combo), or use the **Keyboard & mouse** shortcut in the [Quick panel](Quick-panel).
 - Press **Home + Y** again, or the **✕** tab, to close it.
 
-The deck opens on the screen **without** the game (the other screen from the one that has the controller). The controller stays with the game: you use the deck **by touch**. What you press is sent to the game.
+The deck opens on the screen **without** the game (the other screen from the one that has the controller). The controller stays with the game: you use the deck **by touch**, or with the controller after turning on **Use the controller here** (below). What you press is sent to the game.
 
-With only one screen, it can't open: "Keyboard & mouse needs the second screen".
+With only one screen, or on a TV, the deck can't open: **Home + Y** turns on [Mouse mode](#mouse-mode-a-pointer-any-controller-moves) instead.
 
-If you turned **Keyboard & mouse** off in **More → Features**, its combo and its Quick panel tile are off until you turn it back on (see [Features & simple setup](Features-and-simple-setup)).
+If you turned **Keyboard & mouse** off in **More → Features**, its combo and its Quick panel shortcut are off until you turn it back on (see [Features & simple setup](Features-and-simple-setup)).
 
 At the bottom of the deck:
-- **Sending to: *app*** — where the keys go.
-- **Clipboard** (the clipboard icon) — your last copied texts, to type into the game (see [below](#the-clipboard-button)).
-- **Give the controller to the game** — sends the controller back to the game's screen.
+- **Sending to: *app***: where the keys go.
+- **Clipboard** (the clipboard icon): your last copied texts, to type into the game (see [below](#the-clipboard-button)).
+- **Use the controller here**: a switch. On, the controller works the deck. Off, or **B**, gives it back to the game. It needs Game controls running in that game, and only the Thor's controller (or one that plays as the Thor's) can work the deck. Otherwise the deck stays touch-only and a message says why.
 
 When the deck closes, every key, modifier and mouse button it was holding is released.
 
 ### The pads
 
-Tabs at the top switch pads (only the open one shows its name):
+Tabs at the top switch pads. The open one shows its name. The others show their names for a few seconds when the deck opens and when you switch pads with **L1** / **R1**, then only their icons. With the controller, the tab you're on always shows its name.
 
 | Pad | What's on it |
 |---|---|
-| **PC keys** | A full PC keyboard: Esc, F1–F12, numbers, letters, arrows, Ctrl / Win / Alt, Space, Page Up / Down… A button at the bottom switches to **Simpler keys** (bigger keys, only what typing needs) and back to **All keys**. |
+| **PC keys** | A full PC keyboard: Esc, F1 to F12, numbers, letters, arrows, Ctrl / Win / Alt, Space, Page Up / Down… A button at the bottom switches to **Simpler keys** (bigger keys, only what typing needs) and back to **All keys**. |
 | **Trackpad** | A mouse (see below). |
 | **Numpad** | A number pad. |
 | **Emulator** | RetroArch's default hotkeys, nothing to set up: Menu (F1), Save (F2), Load (F4), Slot − / +, Fast ⏩, Hold ⏩, Rewind ⏪, Slow, Pause, Frame ▸, Reset, Screenshot, Shader ◂ / ▸, Mute, Fullscreen, Game focus, Quit. |
@@ -41,55 +42,93 @@ Tabs at the top switch pads (only the open one shows its name):
 | **Guide** | The game's guide page and your notes (see [Guide & notes](Guide-and-notes)). |
 | **Gyro on / Gyro off** | Only when the game has gyro set up in [Game controls](Game-controls): pauses the gyro for this game, or turns it back on. |
 
+**Hide the pads you never use:** **Keyboard → More options → Keyboard & mouse for games → Which pads show**. Press a pad's tile to hide its tab, and again to show it. **L1** / **R1** skip hidden pads. The Guide tab always stays, and at least one pad stays shown.
+
 **How keys work:** a key stays pressed while your finger is on it (so movement keys work in games). **Shift, Ctrl, Alt and Win are sticky:** one tap = for the next key only, two quick taps = locked on, one more tap = off.
 
 ### The trackpad
 
-The trackpad has three modes. The mode button under the pad (on the left) shows the one you're in; each press moves to the next: **Mouse** → **Touch** → **Direct** → **Mouse**.
+The trackpad has three modes. The mode button under the pad (on the left) shows the one you're in; each press moves to the next: **Mouse**, **Touch**, **Direct**, then **Mouse** again. **Which pads show** can hide modes you don't use too.
 
-**Mouse mode** — a real mouse pointer for the game:
+**Mouse**: a real mouse pointer for the game.
 - **Tap** = left click.
 - **Two fingers:** tap = right click, drag = scroll.
 - **Hold, then move** = drag.
 - Buttons: **Left**, **Middle**, **Right**.
-- **Stick mouse: on / off** — AYN's own mouse mode: once on, click L3 or R3 and that stick moves a pointer. If the deck turned it on, closing the deck turns it off again.
+- **Stick mouse: on / off**: AYN's own mouse mode. Once on, click L3 or R3 and that stick moves a pointer. If the deck turned it on, closing the deck turns it off again.
 
-**Touch mode** — for games that ignore a mouse (the mouse buttons are hidden):
+**Touch**: for games that ignore a mouse (the mouse buttons are hidden).
 - A pointer appears on the game's screen. Move your finger on the trackpad to move it.
 - **Tap** = a finger tap where the pointer is.
 - **Hold, then move** = a finger drag there.
 - **Two fingers** = a swipe.
 
-**Direct mode** — the trackpad *is* the game's screen: "Where you touch here = where the finger lands there". Touch, drag and swipe with one finger, and the same happens at the same place on the game's screen. Handy for swipes: menus, pages, videos like YouTube Shorts.
+**Direct**: the trackpad *is* the game's screen: "Where you touch here = where the finger lands there". Touch, drag and swipe with one finger, and the same happens at the same place on the game's screen. Handy for swipes: menus, pages, videos like YouTube Shorts.
+
+**Pointer speed**: the **−** and **+** beside the trackpad, or **Keyboard → More options → Keyboard & mouse for games → Pointer speed**. It sets how far the pointer moves in Mouse and Touch. Direct has no speed. Mouse mode uses this speed too.
 
 Wayfinder remembers which mode you used.
 
 ### The Clipboard button
 
-Press the **clipboard icon** at the bottom of the deck: a row opens with your **last 5 copied texts** (newest first). Tap one to send it to the game's screen — Wayfinder types it there, key by key (this works in games that ignore paste). If the text has characters a keyboard can't type (some accents, emoji), Wayfinder pastes it instead, then puts your own clipboard back. Press the icon again to close the row.
+Press the **clipboard icon** at the bottom of the deck: a row opens with your **last 5 copied texts** (newest first). Tap one to send it to the game's screen. Wayfinder types it there, key by key (this works in games that ignore paste). If the text has characters a keyboard can't type (some accents, emoji), Wayfinder pastes it instead, then puts your own clipboard back. Press the icon again to close the row.
 
-- The list is kept by the **Wayfinder Keyboard**, so it must be your keyboard (see [Turn it on](#turn-it-on)). If it isn't, the row says "The clipboard list needs Wayfinder Keyboard as your keyboard (Wayfinder → Keyboard)."
-- Nothing copied yet? The row says "Nothing copied yet — copy some text and it shows here."
-- Only text is kept, and nothing is saved or sent — see [The clipboard key](#the-clipboard-key) below.
+- The list is kept by the **Wayfinder Keyboard**, so it must be your keyboard (see [Turn it on](#turn-it-on)). If it isn't, the row says so.
+- Nothing copied yet? The row says so too.
+- Only text is kept, and nothing is saved or sent. See [The clipboard key](#the-clipboard-key) below.
 
 ### The right pad for each app
 
-In Wayfinder → **Keyboard** → **More options**, under **Keyboard & mouse for games**:
+**Keyboard → More options → Keyboard & mouse for games → Each app's pad** (on by default): Keyboard & mouse opens on the pad that fits the app in front. RetroArch gets the Emulator pad, streaming apps the Trackpad, PC emulators such as GameNative the PC keys, video apps the Video pad and music apps the Media pad. Pick another pad in an app and that app keeps your choice.
 
-**Pick the pad for each app** (on by default) — "RetroArch gets the emulator keys, video apps the video pad, streaming apps the trackpad… Your own choice in an app is remembered". If you turn it off, the deck always opens on the last pad you used.
+Off: the deck always opens on the last pad you used.
 
 ### My pad: your own buttons
 
 Make buttons that type a text or press a key combo (for example **Ctrl+Z**, **F5** for a quick save, **Alt+Enter**).
 
-1. Go to Wayfinder → **Keyboard** → **More options** → **Your own buttons (the "My pad" page of Keyboard & mouse)**.
+1. Go to **Keyboard → More options → Keyboard & mouse for games → My pad**.
 2. Choose **Types text** or **Presses keys**.
 3. Fill in the **Button name**, and the text or the keys (like "Ctrl+S" or "F5").
 4. Press **Add**.
 
 No buttons yet? Start from an example: **Undo**, **Quick save**, **Full screen** or a text snippet.
 
-If Wayfinder doesn't understand the keys, it says so: "Didn't recognise … — try Ctrl+S, Alt+Enter, F5, Esc".
+Write keys with a plus between them: Ctrl, Alt, Shift or Win, then one key (Esc, Enter, Tab, Space, an arrow, PgUp, F1 to F12, a letter or a digit). If Wayfinder doesn't understand the keys, it says so and gives examples.
+
+## Mouse mode: a pointer any controller moves
+
+New in 1.5. Mouse mode puts a mouse pointer on the screen, and every connected controller moves it: the Thor's own, a docked one, a Bluetooth or a 2.4 GHz one. It works in every app and on the home screen.
+
+| Control | What it does |
+|---|---|
+| Left stick | Moves the pointer (at the **Pointer speed** above) |
+| Right stick | Scrolls |
+| **R2** | Click. Hold it to drag. |
+| **L2** | Right click |
+| **B** | Back |
+
+On an Xbox controller the triggers are **RT** and **LT**, on a Nintendo one **ZR** and **ZL**. A, X, the D-pad, Start, Select, the shoulders and your combos work as usual.
+
+**Turn it on or off:**
+- **Hold L3 + R3 (both stick clicks) for 2 seconds**, on any controller. A quick press of both still goes to the game as usual.
+- The **Mouse mode** shortcut in the [Quick panel](Quick-panel).
+- **Home + Y** where Keyboard & mouse can't open (one screen, or a TV).
+- The action **Mouse mode**, on a combo or the AYN button (see [The controller](The-controller#combos)).
+
+A message says it's on, with the buttons named as on the controller in your hand.
+
+Good to know:
+- It pauses while a Wayfinder window has the controller (the Quick panel, Game controls) and while Wayfinder Keyboard is open.
+- It ends when the Thor sleeps, when you turn Wayfinder off, or with **Home + Back** held for 5 seconds.
+- Android draws the pointer on the top screen only (a TV shows it too).
+- Games that only take touches ignore mouse clicks.
+- No gyro while it's on.
+- A single Joy-Con held sideways moves the pointer but can't click.
+- Holding L3 + R3 doesn't turn it on while a game's [Game controls](Game-controls) give a stick click another job, or while a combo of yours uses both stick clicks.
+- To use another controller, **Wayfinder handles controllers** must be on (see [Bluetooth & USB controllers](Bluetooth-and-USB-controllers)). A message says so.
+
+**AYN's mouse mode** (the Thor's own, where a stick click picks the stick) is still there: the **AYN's mouse mode** shortcut and action. Turning on one turns off the other. Combos you made for AYN's mouse mode before 1.5 keep AYN's.
 
 ## Wayfinder Keyboard
 
@@ -97,46 +136,66 @@ A keyboard you can use by touch **or with the controller**. When you type in a t
 
 ### Turn it on
 
-Go to Wayfinder → **Keyboard**. The page shows the main settings first: this button, **Where it opens**, **The D-pad picks the keys** and your languages. The controller help and the Keyboard & mouse settings (your own buttons, the pad for each app) are behind **More options**.
-
-The big button at the top shows what to do:
-- **Turn on Wayfinder Keyboard** — one press; your old keyboard stays available.
-- **Use Wayfinder Keyboard** — one press to make it the keyboard in use.
-- **Wayfinder Keyboard is on** — press it to switch keyboards.
+Go to Wayfinder → **Keyboard**. The big button at the top shows what to do:
+- **Turn on Wayfinder Keyboard**: one press; your old keyboard stays available.
+- **Use Wayfinder Keyboard**: one press to make it the keyboard in use.
+- **Wayfinder Keyboard is on**: press it to switch keyboards.
 
 The welcome tour can also set it up for you.
 
 ### Where it opens
 
-**Where it opens:**
-- **Bottom screen** (default) — with a text box on the top screen, the keyboard fills the bottom screen, so the game keeps the whole top one. A strip shows the text around the cursor.
-- **Same screen** — always at the bottom of the screen you're typing on, like a phone.
+**Keyboard → Where it opens:**
+- **Bottom screen** (default): with a text box on the top screen, the keys fill the bottom screen, so the game keeps the whole top one. A line above the keys shows the text around the cursor.
+- **Same screen**: always at the bottom of the screen you're typing on, like a phone.
 
-**The thin strip on the top screen:** while you type on the bottom screen, a thin strip stays at the bottom of the top screen. It says "⌨ Typing on the bottom screen — ↵ or B when done". Some games (for example Tomodachi Life in the Eden emulator) check whether a keyboard is open: the strip keeps them waiting while you type.
+A text box on the bottom screen gets its keys on that screen. The **Move up** or **Move down** button above the keys sends them to the other screen, for that box only.
 
-**↵ (Enter)** works as usual: it sends Enter, or the text box's own action. In this mode, after an action key — **Done**, **Go**, **Search** or **Send** — the keyboard also closes by itself. After **Next**, or a new line, it stays open. **B** closes it at any time.
+With one screen, or docked with the bottom screen off, the keys open where you type, on the TV too. A text box on the TV gets its keys on the TV, also when the bottom screen stays lit beside it. With the TV showing the top screen and the bottom one lit, a text box on the top screen gets its keys on the top screen, so the TV shows them; **Move down** still sends them to the bottom screen. If the TV can't show the keys, they open on the Thor's own screen when one is lit, and a message says "The TV can't show the keys, so they're here". So far this has only been tried with a simulated TV, not a real one.
+
+**↵ (Enter)** works as usual: it sends Enter, or the text box's own action. With the keys on the other screen, after an action key (**Done**, **Go**, **Search** or **Send**) the keyboard also closes by itself. After **Next**, or a new line, it stays open. **B** closes it at any time.
+
+### Keep a thin bar
+
+**Keyboard → Keep a thin bar** (on by default). This matters only while the keys are on the other screen. A thin bar stays on the screen you're typing on: it says where the keys are, what picks a key, what **Start** does in this box, and that **B** closes.
+
+Some games need a keyboard on their own screen: Eden's name boxes, for one, take the text the moment none is showing. Android then draws its black keyboard bar under the thin bar. Off: no thin bar and no black bar, but those games take an empty name before you type.
 
 ### Type with the controller
 
 | Button | What it does |
 |---|---|
 | Left stick | Pick a key (click it: show this help) |
-| A | Type the key · hold for accents |
+| A | Type the key; hold for accents |
 | D-pad | Move the text cursor |
 | B (or Back) | Close the keyboard |
 | X | Delete |
 | Y | Space |
 | L2 | Shift (twice: caps lock) |
-| R2 | Symbols ↔ letters |
+| R2 | Symbols or letters |
 | L1 / R1 | Jump a word left / right |
-| Start | Enter |
+| Start | The box's Enter |
 | Select | Next language |
 
 **The D-pad picks the keys** (off by default): turn it on if you prefer the D-pad to move between keys. Then the left stick moves the text cursor.
 
-The same help is on the keyboard itself: the **?** key, or click the left stick. It's also on the Keyboard page, under **More options**.
+Push up from the top row to reach the buttons above the keys. The same help is on the keyboard itself: its **Buttons** key, or click the left stick.
 
-The first time the keyboard opens on the other screen, a short tip shows these buttons.
+### Swipe to type
+
+**Keyboard → Swipe to type** (on by default, new in 1.5): slide a finger across the letters and the word goes in when you lift. A tap still types one letter, and holding a key still gives its accents. The controller types as before.
+
+- Swiped words get their spaces by themselves, and punctuation goes right after the word.
+- The other words your swipe could be show above the keys until the next key: tap one to put it in instead.
+- **Backspace** right after a swipe deletes the whole word.
+- Swipe reads a word list for each language and **learns nothing**.
+- It isn't in Japanese, Chinese, Korean, Ukrainian, Arabic or Hebrew, nor in password and number boxes.
+
+**Block offensive words** (on by default): swipe never offers a swear word, not even among the other words above the keys. Off: a swear word goes in only when your swipe matches it best, and never shows among the other words. Slurs are removed from swipe's word lists, in every language, so they never come from swipe, whatever this says. Typing letter by letter types any word, as before.
+
+### Number row
+
+**Keyboard → Number row above the letters** (off by default): a row of keys from 1 to 0 sits above the letters. Off, the numbers are on the **?123** page, or hold a key of the top row to type the small digit on it.
 
 ### Touch tips
 
@@ -145,7 +204,7 @@ The first time the keyboard opens on the other screen, a short tip shows these b
 
 ### Emoji
 
-Press the **🙂** key in the bottom row. The emoji page opens with three rows of emoji, in **five groups**: faces; hands and signs; hearts, animals and nature; games, gadgets and things; food and drink.
+Press the emoji key (the smiling face) in the bottom row. The emoji page opens with three rows of emoji, in **five groups**: faces; hands and signs; hearts, animals and nature; games, gadgets and things; food and drink.
 
 - The **group key** (it shows the next group's emoji and **›**) steps to the next group.
 - **ABC** goes back to the letters (with the controller, **R2** does too).
@@ -153,21 +212,34 @@ Press the **🙂** key in the bottom row. The emoji page opens with three rows o
 
 ### The clipboard key
 
-The **clipboard key** (the clipboard icon in the bottom row) shows your **last 5 copied texts** in a strip above the keys, newest first. Tap one to type it (with the controller: push left or right to pick one — the same way you pick keys — then press **A**). **✕** closes the strip. When nothing has been copied yet, the key is greyed out and does nothing.
+The **clipboard key** (the clipboard icon in the bottom row) shows your **last 5 copied texts** in a strip above the keys, newest first. Tap one to type it (with the controller: push left or right to pick one, the same way you pick keys, then press **A**). **✕** closes the strip. When nothing has been copied yet, the key is greyed out and does nothing.
 
 The same list is on the **Clipboard** button of [Keyboard & mouse](#the-clipboard-button).
 
 How the list is kept:
 - **Only while Wayfinder Keyboard is your keyboard.** Android only lets the keyboard in use read the clipboard.
-- **In memory only** — never saved, never sent anywhere.
+- **In memory only**: never saved, never sent anywhere.
 - **Only text**, up to 20,000 characters per copy. Text that an app marks as sensitive (for example a password copied from a password manager) is skipped.
 - It's **forgotten** after an hour, when Android clears its clipboard, or when you choose another keyboard.
 
+### How the keys look
+
+These change both Wayfinder Keyboard and Keyboard & mouse:
+- **How the keys look**: **Plain** (default): solid keys with no gloss. **Glass**: see-through keys with a gloss; on the other screen and on Keyboard & mouse the game behind them is blurred. **Black keys**: black keys on a black board for OLED screens, with only the letters and the accent in colour.
+- **Key colours**: **Wayfinder's** (default, Wayfinder's own blue), one of the colour sets, or **Your own…** (the keys, the letters and the accent of Enter and Shift).
+- **See-through keys**: how much of the game shows through the keys. Off by default. The letters stay solid.
+
+The look of the rest of Wayfinder is on its own page: see [Appearance](Appearance).
+
 ### Languages
 
-17 languages: English (US), Français (Canada), Français (AZERTY), Español, Português, Deutsch (QWERTZ), Italiano, Svenska / Suomi, Norsk, Dansk, Polski, Türkçe, Русский, Українська, Ελληνικά, العربية, עברית.
+20 languages: English (US), Français (Canada), Français (AZERTY), Español, Português, Deutsch (QWERTZ), Italiano, Svenska / Suomi, Norsk, Dansk, Polski, Türkçe, Русский, Українська, Ελληνικά, العربية, עברית, 日本語 (ローマ字), 中文 (拼音) and 한국어 (두벌식).
 
-Wayfinder → **Keyboard** shows **your languages** (the ones that are on). Press one to turn it off. To add one, press **Add a language**: the other languages appear — press one to turn it on. The globe key (or **Select**) switches between the ones that are on.
+**Keyboard** shows **your languages** (the ones that are on), in the order the globe key steps through them. Press one to turn it off. To add one, press **Add a language**. Change language with the globe key, **Select**, or by holding Space.
+
+- **Japanese** turns romaji into kana. **L1** or **R1** picks a word (so does a digit of the number row, while it shows), **Y** converts and **Start** puts the word in. Known limit: the word suggestions don't always come in the usual order yet, so a rare word or a piece of a longer word can come before the common one (for じしょ, 自処 comes before 辞書). A fix is planned for 1.5.1.
+- **Chinese** turns pinyin into characters. **L1** or **R1** picks a word and **Y** puts it in.
+- **Korean** (new in 1.5) builds each syllable as you type. Shift gives ㄲ ㄸ ㅃ ㅆ ㅉ ㅒ ㅖ, Backspace removes one part at a time, and Space or Enter finishes the syllable.
 
 ### Passwords
 
@@ -178,5 +250,6 @@ In a password field, the text preview is hidden with dots, and the keyboard on t
 While Wayfinder's keyboard is open, the controller types: the app's [Game controls](Game-controls) pause until it closes.
 
 ## See also
-- [Game controls](Game-controls) — turn buttons into keys or mouse clicks.
-- [Guide & notes](Guide-and-notes) — the deck's **Guide** tab.
+- [Game controls](Game-controls): turn buttons into keys or mouse clicks.
+- [Guide & notes](Guide-and-notes): the deck's **Guide** tab.
+- [Bluetooth & USB controllers](Bluetooth-and-USB-controllers)

@@ -3,12 +3,12 @@
 **Start**
 - [Getting started](Getting-started)
 - [Features & simple setup](Features-and-simple-setup)
-- [1.5 beta](1.5-beta) (pre-release)
-- [Where things moved](Where-things-moved) (in the beta)
+- [Where things moved](Where-things-moved)
 
 **Everyday**
 - [Two screens](Two-screens)
 - [The controller](The-controller)
+- [Bluetooth & USB controllers](Bluetooth-and-USB-controllers)
 - [Quick panel](Quick-panel)
 - [Screens, brightness & sound](Screens-brightness-and-sound)
 
