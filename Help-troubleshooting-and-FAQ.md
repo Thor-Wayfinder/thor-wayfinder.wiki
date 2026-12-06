@@ -198,6 +198,8 @@ Check **Controller → Where Game controls work** (not **Nowhere**), and that ga
 
 ### The bottom screen stays black, but touch still works
 
+Touch not working either? The same fix applies.
+
 Something turned it off underneath: another app, AYN's own "bottom screen off" (holding the AYN button), or a brightness at 0. Double tap the black screen, or press **More → Help & status → Bottom screen stays black → Turn it back on** (above **Questions and fixes**): Wayfinder turns it back on, whatever did it. The button works even when touch doesn't. The **Bottom screen off / on** action (a combo, the AYN button, the Quick panel) does the same when the screen is dark. If only one app stays black, move it to the top screen and back.
 
 Since Wayfinder 1.5, while Wayfinder has the AYN button, it turns the bottom screen back on by itself within a second or two after AYN's own "bottom screen off" comes on, unless you just chose it in AYN's drawer. It does the same when you give the AYN button back to Wayfinder (**AYN button opens the panel** turned back on). Docked to a TV, it leaves it as it is, and it comes back on a few seconds after you unplug the TV.
