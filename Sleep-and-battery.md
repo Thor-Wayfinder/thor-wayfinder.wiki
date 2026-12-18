@@ -67,15 +67,19 @@ The opposite: **Stay awake** keeps the screens on. See [Screens, brightness & so
 ## The Battery page
 
 Wayfinder → **Battery** (on the Hub) gathers what makes the battery last:
-- **Now**: what the Thor draws right now (watts), the time left at that rate (on battery), and the CPU's top speed in force ("limited by ClusterTune" when it is). Most of the battery goes to the screens: brightness saves the most.
-- **Charging**: the two switches below.
+- **Now**: what the Thor draws right now (watts), the time left at that rate (on battery), and the CPU's top speed in force ("limited by ClusterTune", or "limited by another app" when another app holds the CPU limits). Most of the battery goes to the screens: brightness saves the most.
+- **Charging**: the switches below.
 - **Sleep & standby**: this page.
 
 ## Charging: 80 % limit and direct power
 
-Two of AYN's own charging settings, on **Battery → Charging**. Each says what the charger does **right now**:
+Two of AYN's own charging settings, on **Battery → Charging**, and a rule for the second one. Each says what the charger does **right now**:
 - **Stop charging at 80 %**: charging stops at 80 %: the battery wears out more slowly. It doesn't bring a fuller battery down: plugged in at 100 %, it stays at 100 % until you use it. The Hub's status line then says "80 % limit" instead of "charging".
 - **Direct power when plugged in**: plugged in, the Thor runs from the charger and the battery rests (cooler, and kinder to it in long sessions).
+- **Rest the battery by itself** (**Off** by default): Wayfinder turns **Direct power** on for you.
+  - **At a level**: plugged in, once the battery reaches your level (**From this level**: 20 %, 40 %, 60 % or 80 %), Direct power goes on and the battery rests. Below the level, it charges first.
+  - **While playing**: the same, but only while a game is open, to keep it cooler.
+  - Wayfinder turns off only what it turned on: when you unplug, the game closes or you pick **Off**. Once on, it stays on until the battery is 3 points under the level. If you turn Direct power off by hand, it stays off until you unplug. A Direct power you turned on yourself is never touched.
 
 Wayfinder checks that AYN's system applied the switch, and applies it itself if not.
 

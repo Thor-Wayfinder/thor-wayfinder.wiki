@@ -33,7 +33,7 @@ You can choose the screen an app always opens on.
 
 When that app starts on the other screen, Wayfinder moves it to its screen. If you move it yourself while it's open, it stays where you put it. The next time it starts, it goes back to its **Opens on** screen.
 
-Wayfinder's own ways of opening an app follow it too: a Quick panel tile, an Open combo set to "The controller's screen" and the Media card's Open. An app already showing on a screen stays there.
+Wayfinder's own ways of opening an app follow it too: a Quick panel tile, an Open combo set to "The controller's screen" and the Media card's app icon. An app already showing on a screen stays there.
 
 A combo that opens an app can also choose its screen: see [The controller → Open an app, a pair or a page with a combo](The-controller#open-an-app-a-pair-or-a-page-with-a-combo).
 
@@ -99,7 +99,8 @@ You can also use the **Close background apps** shortcut in the Quick panel (pres
 It has **no combo by default**. To use it:
 - give it a combo in **Controller → Combos** (**+ Add a combo**), or
 - give it to the AYN button (tap, hold or double tap), or
-- put it on a game button in [Game controls](Game-controls) (**Action**).
+- put it on a game button in [Game controls](Game-controls) (**Action**), or
+- add the **Close this app** shortcut to the [Quick panel](Quick-panel#shortcut-tiles) (press it twice): it closes the app the panel opened over.
 
 ### Close the other screen's app
 
@@ -145,10 +146,12 @@ If double-tapping Back does nothing, Android may think the Thor's first setup is
 New in 1.5 (GitHub #153). When the Thor is docked to a TV and its bottom screen goes dark, or on a handheld with one screen, Wayfinder uses only the screen you see:
 
 - Wayfinder opens on that screen, and **Your combos** doesn't show.
-- Moving apps, sending or locking the controller, app pairs, the bottom screen's actions and Keyboard & mouse say why they can't act. On the Quick panel their shortcuts are dimmed.
+- When you dock, the controller moves to the main screen.
+- Moving apps, sending or locking the controller, app pairs, the bottom screen's actions and Keyboard & mouse say why they can't act. On the Quick panel their shortcuts show their icon crossed out.
+- The Quick panel opens on the TV, drawn at the Thor's size. A tap of Home opens it (see [Quick panel](Quick-panel#open-and-close-it)).
 - **Home on the top screen** and **Home on both screens** go home on the screen you are using.
 - **Both screens dark** isn't used on a TV: turn the TV off instead. With one screen, it turns that screen off and a double tap brings it back.
-- A text box on the TV gets Wayfinder Keyboard on the TV. If the TV can't show the keys, they open on the Thor's own screen with a short note. A USB or Bluetooth keyboard and mouse work as usual.
+- A text box on the TV gets Wayfinder Keyboard on half the TV, with a line that shows your text (see [Half-screen keys](Keyboard-and-mouse#half-screen-keys)). If the TV can't show the keys, they open on the Thor's own screen with a short note. A USB or Bluetooth keyboard and mouse work as usual.
 - **Home + Y** turns on [Mouse mode](Keyboard-and-mouse#mouse-mode-a-pointer-any-controller-moves) there: a pointer any controller moves.
 - Docked, a connected controller set to Nintendo, Xbox or PlayStation face buttons on its page keeps that choice (see [Bluetooth and USB controllers](Bluetooth-and-USB-controllers#a-controllers-page)).
 - A game started on the TV gets its own performance settings, and Do not disturb while playing counts it.

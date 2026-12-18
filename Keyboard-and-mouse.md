@@ -56,6 +56,7 @@ The trackpad has three modes. The mode button under the pad (on the left) shows 
 - **Hold, then move** = drag.
 - Buttons: **Left**, **Middle**, **Right**.
 - **Stick mouse: on / off**: AYN's own mouse mode. Once on, click L3 or R3 and that stick moves a pointer. If the deck turned it on, closing the deck turns it off again.
+- **Scroll strip** (off by default; **Keyboard → More options → Keyboard & mouse for games → Scroll strip**): a narrow strip along the trackpad's right edge, marked with arrows. Drag one finger up or down in it to scroll like a mouse wheel; a tap there still clicks.
 
 **Touch**: for games that ignore a mouse (the mouse buttons are hidden).
 - A pointer appears on the game's screen. Move your finger on the trackpad to move it.
@@ -65,7 +66,7 @@ The trackpad has three modes. The mode button under the pad (on the left) shows 
 
 **Direct**: the trackpad *is* the game's screen: "Where you touch here = where the finger lands there". Touch, drag and swipe with one finger, and the same happens at the same place on the game's screen. Handy for swipes: menus, pages, videos like YouTube Shorts.
 
-**Pointer speed**: the **−** and **+** beside the trackpad, or **Keyboard → More options → Keyboard & mouse for games → Pointer speed**. It sets how far the pointer moves in Mouse and Touch. Direct has no speed. Mouse mode uses this speed too.
+**Pointer speed**: the **−** and **+** beside the trackpad, or **Keyboard → More options → Keyboard & mouse for games → Pointer speed**. It sets how far the pointer moves in Mouse and Touch. Direct has no speed. Mouse mode uses this speed too. Under it, **Plus and minus buttons** puts the − and + **On the right** (default), **On the left**, or **Off** (the trackpad gets their room, and the speed changes only there).
 
 Wayfinder remembers which mode you used.
 
@@ -89,7 +90,7 @@ Make buttons that type a text or press a key combo (for example **Ctrl+Z**, **F5
 
 1. Go to **Keyboard → More options → Keyboard & mouse for games → My pad**.
 2. Choose **Types text** or **Presses keys**.
-3. Fill in the **Button name**, and the text or the keys (like "Ctrl+S" or "F5").
+3. Fill in the **Button name**, and the text or the keys (like "Ctrl+S" or "F5"). For **Presses keys**, you can also press the keys on a keyboard or on Keyboard & mouse, and they fill in.
 4. Press **Add**.
 
 No buttons yet? Start from an example: **Undo**, **Quick save**, **Full screen** or a text snippet.
@@ -151,15 +152,25 @@ The welcome tour can also set it up for you.
 
 A text box on the bottom screen gets its keys on that screen. The **Move up** or **Move down** button above the keys sends them to the other screen, for that box only.
 
-With one screen, or docked with the bottom screen off, the keys open where you type, on the TV too. A text box on the TV gets its keys on the TV, also when the bottom screen stays lit beside it. With the TV showing the top screen and the bottom one lit, a text box on the top screen gets its keys on the top screen, so the TV shows them; **Move down** still sends them to the bottom screen. If the TV can't show the keys, they open on the Thor's own screen when one is lit, and a message says "The TV can't show the keys, so they're here". So far this has only been tried with a simulated TV, not a real one.
+With one screen, or docked with the bottom screen off, the keys open where you type, on the TV too (see [Half-screen keys](#half-screen-keys)). A text box on the TV gets its keys on the TV, also when the bottom screen stays lit beside it. With the TV showing the top screen and the bottom one lit, a text box on the top screen gets its keys on the top screen, so the TV shows them; **Move down** still sends them to the bottom screen. If the TV can't show the keys, they open on the Thor's own screen when one is lit, and a message says "The TV can't show the keys, so they're here". So far this has only been tried with a simulated TV, not a real one.
 
-**↵ (Enter)** works as usual: it sends Enter, or the text box's own action. With the keys on the other screen, after an action key (**Done**, **Go**, **Search** or **Send**) the keyboard also closes by itself. After **Next**, or a new line, it stays open. **B** closes it at any time.
+**↵ (Enter)** works as usual: it sends Enter, or the text box's own action. With the keys on the other screen, after an action key (**Done**, **Go**, **Search** or **Send**) the keyboard also closes by itself. After **Next**, or a new line, it stays open. **B** closes it at any time. When the text box goes away, the keys close by themselves: press **A** on the box to type again.
+
+**Show the keyboard**: an action for a combo (**Controller → Combos**, in the Controller group) that shows Wayfinder Keyboard's keys for the text box in use. The same combo hides them.
+
+### Half-screen keys
+
+**Keyboard → Half-screen keys** (on by default). With one screen, or docked on a TV, the keys open on half the screen you see, over the app. A line above them shows the text around the cursor, and the controller works as on the bottom screen. When the text box is in the lower half, the keys open on the top half instead.
+
+Off: the keyboard opens like a phone's, and the app moves up above it. A text box on a TV keeps its half-screen keys either way. A change counts the next time the keys open. So far this has only been tried with a simulated TV.
 
 ### Keep a thin bar
 
 **Keyboard → Keep a thin bar** (on by default). This matters only while the keys are on the other screen. A thin bar stays on the screen you're typing on: it says where the keys are, what picks a key, what **Start** does in this box, and that **B** closes.
 
 Some games need a keyboard on their own screen: Eden's name boxes, for one, take the text the moment none is showing. Android then draws its black keyboard bar under the thin bar. Off: no thin bar and no black bar, but those games take an empty name before you type.
+
+While it's on, pick what the bar says: **Full** (default) shows the hints above, **Short** says only where the keys are, on a lower bar, and **Empty** keeps the bar with nothing on it.
 
 ### Type with the controller
 
@@ -178,6 +189,8 @@ Some games need a keyboard on their own screen: Eden's name boxes, for one, take
 | Select | Next language |
 
 **The D-pad picks the keys** (off by default): turn it on if you prefer the D-pad to move between keys. Then the left stick moves the text cursor.
+
+Hold the stick or the D-pad to keep moving, on the keys or the text cursor.
 
 Push up from the top row to reach the buttons above the keys. The same help is on the keyboard itself: its **Buttons** key, or click the left stick.
 
@@ -212,7 +225,7 @@ Press the emoji key (the smiling face) in the bottom row. The emoji page opens w
 
 ### The clipboard key
 
-The **clipboard key** (the clipboard icon in the bottom row) shows your **last 5 copied texts** in a strip above the keys, newest first. Tap one to type it (with the controller: push left or right to pick one, the same way you pick keys, then press **A**). **✕** closes the strip. When nothing has been copied yet, the key is greyed out and does nothing.
+The **clipboard key** (the clipboard icon in the bottom row) opens the clipboard page: your **last 5 copied texts**, one per row, newest first. Tap one to type it, or with the controller press **A** on the lit text. Its **✕**, or **X** with the controller, deletes it from Wayfinder's list (the system clipboard keeps it). A text you copy while the page is open shows at once. **ABC** goes back to the letters. With nothing copied yet, the page says so.
 
 The same list is on the **Clipboard** button of [Keyboard & mouse](#the-clipboard-button).
 
@@ -237,7 +250,7 @@ The look of the rest of Wayfinder is on its own page: see [Appearance](Appearanc
 
 **Keyboard** shows **your languages** (the ones that are on), in the order the globe key steps through them. Press one to turn it off. To add one, press **Add a language**. Change language with the globe key, **Select**, or by holding Space.
 
-- **Japanese** turns romaji into kana. **L1** or **R1** picks a word (so does a digit of the number row, while it shows), **Y** converts and **Start** puts the word in. Known limit: the word suggestions don't always come in the usual order yet, so a rare word or a piece of a longer word can come before the common one (for じしょ, 自処 comes before 辞書). A fix is planned for 1.5.1.
+- **Japanese** turns romaji into kana. **L1** or **R1** picks a word (so does a digit of the number row, while it shows), **Y** converts and **Start** puts the word in. Since 1.5.1 the usual word comes first more often (辞書 before 自処), and a verb typed in full gets the verb first too. Known limit: words are still scored one at a time, so a short reading typed alone can put a rarer form first, with the usual one close behind.
 - **Chinese** turns pinyin into characters. **L1** or **R1** picks a word and **Y** puts it in.
 - **Korean** (new in 1.5) builds each syllable as you type. Shift gives ㄲ ㄸ ㅃ ㅆ ㅉ ㅒ ㅖ, Backspace removes one part at a time, and Space or Enter finishes the syllable.
 

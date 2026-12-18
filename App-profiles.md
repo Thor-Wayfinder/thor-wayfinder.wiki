@@ -39,7 +39,7 @@ Under **More options**:
 | **When the app moves** | **Automatic** (default) / Keep running / Reopen | How this app moves to the other screen. See [below](#when-the-app-moves-firefox). |
 | **Back button** | **Automatic** (default) / Wayfinder / The game | Who gets the controller's Back button in this app. See [below](#the-back-button-retroarch-and-other-emulators). |
 
-Game controls on or off for this app: **Home + X** → **Game settings** → **Game controls in this app** (see [below](#game-controls-for-one-app)). The bottom screen for this app: **Game settings → Performance → Bottom screen while *app* is on top**: **Off** turns the bottom screen off when this app comes to the top screen, **Keep on** keeps it on and stops **Off when unused**, **Usual** follows your usual setting.
+Game controls on or off for this app: **Home + X** → **Game settings** → **Game controls in this app** (see [below](#game-controls-for-one-app)). The bottom screen for this app: **Game settings → Performance → Bottom screen while *app* is on top**: **Off** turns the bottom screen off when this app comes to the top screen, **Keep on** keeps it on and stops **When unused** (also while this app is on the bottom screen, or its own second screen covers it), **Usual** follows your usual setting.
 
 ### Your home screen app
 
@@ -47,12 +47,12 @@ A home screen app (a launcher such as Cocoon or iiSU) can have its own settings 
 
 ## ClusterTune, Pulse and other apps
 
-**ClusterTune or Pulse installed:** Wayfinder leaves the CPU to it, so the two never fight:
+**ClusterTune or Pulse installed, or another app that holds the CPU limits** (such as Thor Guard's CPU caps): Wayfinder leaves the CPU to it, so the two never fight:
 - no per-game **Performance** (here, in Game controls → **Game settings** → **Performance**, and in **Keep for *game***);
-- the Quick panel's **Performance** shortcut and widget show the tuner's name and change nothing (AYN's Medium and High raise the CPU's minimum speeds: above the tuner's limits, the CPU would sit pinned at them, hotter);
+- the Quick panel's **Performance** shortcut and widget show the tuner's name (or **Another app**) and change nothing (AYN's Medium and High raise the CPU's minimum speeds: above the tuner's limits, the CPU would sit pinned at them, hotter);
 - with Pulse, the per-game fan and refresh rate stand down too.
 
-Use the tuner's own profiles; everything else in Wayfinder works as usual. Nothing is deleted: if the tuner is uninstalled, your choices come back.
+Use the tuner's own profiles; everything else in Wayfinder works as usual. Nothing is deleted: if the tuner is uninstalled, or the other app lets go of the CPU limits, your choices come back (within a few seconds). For another app, **Help & status → Other apps on this Thor** shows **Another app: handled**.
 
 **The ClusterTune tile** (new in 1.5): with ClusterTune 1.5 or later, the Quick panel can show ClusterTune's profile and switch it in one press. The first press makes ClusterTune ask whether Wayfinder may use it. See [The ClusterTune tile](Quick-panel#the-clustertune-tile). **Help → Other apps** mentions it too.
 

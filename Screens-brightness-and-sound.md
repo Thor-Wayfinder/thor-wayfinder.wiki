@@ -41,7 +41,7 @@ The Thor keeps this colour level by itself, even after a restart or without Wayf
 
 "Top screen only" in the Quick panel turns the bottom screen off. "Bottom screen only" turns the **top** screen off the same way.
 
-**Off when unused** counts from the last time you used that screen: your last touch, the moment it woke, or the moment an app came to it. It waits while the controller is on the bottom screen, while Wayfinder Keyboard or Keyboard & mouse is there, and while the app on top is set to **Keep on**.
+**Off when unused** counts from the last time you used that screen: your last touch, the moment it woke, or the moment an app came to it. It waits while the controller is on the bottom screen, while Wayfinder Keyboard or Keyboard & mouse is there, and while an app set to **Keep on** is on top, on the bottom screen, or covers the bottom screen with its own second screen. An app that starts showing its own screen on the bottom counts as use, and turns the bottom screen back on if it was off.
 
 **The controller moves up:** if the controller was on the bottom screen when it went dark, it moves to the top screen (see [The controller](The-controller#which-screen-has-the-controller)).
 
@@ -82,7 +82,7 @@ With two apps on the screens, the higher rate wins. Your own setting comes back 
 - Quick panel shortcuts: **Performance** (Standard, Medium, High) and **Fan** (Quiet, Smart, Sports, Custom). The Fan shortcut never turns the fan off. The **Fan curve** shortcut opens AYN's fan-curve editor (the Custom mode follows it). The **Performance** widget has all three.
 - Per app or per game: [Game controls](Game-controls) → **Game settings** → **Performance**, or **Keep for *game*** in the Quick panel. A game can have the fan **Off** there.
 
-Using ClusterTune or Pulse? See [ClusterTune, Pulse and other apps](App-profiles#clustertune-pulse-and-other-apps). With ClusterTune 1.5 or later, the Quick panel's [ClusterTune tile](Quick-panel#the-clustertune-tile) switches its profiles.
+Using ClusterTune, Pulse, or another app that limits the CPU (such as Thor Guard)? See [ClusterTune, Pulse and other apps](App-profiles#clustertune-pulse-and-other-apps). With ClusterTune 1.5 or later, the Quick panel's [ClusterTune tile](Quick-panel#the-clustertune-tile) switches its profiles.
 
 ## Frame-rate counter (FPS)
 
@@ -124,7 +124,7 @@ This is for when Android's navigation bar is set to hidden (AYN's setting) but c
 
 On the same card:
 - **Screen recordings** picks their folder: **Movies / Wayfinder** (default) or **With my screenshots**.
-- **Sound**: **Off** (default) records up to 3 minutes, with no sound. **Game sound** adds the sound of games and videos, with no time limit. Picking it the first time asks for Android's audio permission, and Android asks for your OK before every recording. Wayfinder never records the microphone, only the sound apps play. An app that refuses recording stays silent.
+- **Sound**: **Off** (default) records up to 3 minutes, with no sound; the message when a recording starts says so and where to add it. **Game sound** adds the sound of games and videos, with no time limit. Picking it the first time asks for Android's audio permission, and Android asks for your OK before every recording. Wayfinder never records the microphone, only the sound apps play. An app that refuses recording stays silent.
 
 A recording with sound stops and saves when you stop it, the screen goes off, the game leaves both screens, or storage runs low.
 

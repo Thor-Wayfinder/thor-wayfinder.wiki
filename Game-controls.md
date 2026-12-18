@@ -128,13 +128,13 @@ Select the **Gyro** pill in the middle of the drawing and press **A**.
 
 **Touching screen**: the gyro aims only while a finger rests on either screen. For example, rest a thumb on the bottom screen to aim, and lift it to stop.
 
-**Speed** and **Steadiness** (for hand shake: **Off**, **Light**, **Strong**, **Most**) are on the panel. **More gyro feel ›** has **Up / down speed**, **Invert up / down**, **Left / right comes from** (**Turn + tilt**, recommended, **Turn** or **Tilt**), **Still zone** (turning slower than this moves nothing) and, for the stick modes, **Game's stick deadzone** (most games ignore small stick moves: this jumps over them, so small turns still count).
+**Speed** (up to ×10) and **Steadiness** (for hand shake: **Off**, **Light**, **Strong**, **Most**) are on the panel. Once a quick turn puts the stick all the way, the game's own camera speed is the limit: raise it in the game too. **More gyro feel ›** has **Up / down speed**, **Invert up / down**, **Left / right comes from** (**Turn + tilt**, recommended, **Turn** or **Tilt**), **Still zone** (turning slower than this moves nothing) and, for the stick modes, **Game's stick deadzone** (most games ignore small stick moves: this jumps over them, so small turns still count) and **Game's stick curve** (**Off** by default: many games turn the camera slowly for small stick moves, and **Mild** or **Steep** makes up for it, so small turns of the Thor move the camera more).
 
 **Calibrate:** if the aim drifts, put the Thor down on a table and press **Calibrate**. Wayfinder also calibrates by itself when the Thor lies still for a moment.
 
 **Pause the gyro:** the action **Gyro on / off** turns the game's gyro off and back on. Use it from a combo, the AYN button, a button's **Hold: 2nd**, or the **Gyro** tile of the Quick panel. The [Keyboard & mouse](Keyboard-and-mouse) deck also shows a **Gyro on / Gyro off** tab for a game with gyro.
 
-**A Nintendo controller** (Joy-Con, Switch Pro) has its own **motion** pill on its tab: the stick it moves, **Speed**, **Invert** (Off, Left / right, Up / down, Both) and **Turning it aims** (Left / right or Up / down). After you choose, set it down for a second so it finds its centre.
+**A Nintendo controller** (Joy-Con, Switch Pro) has its own **motion** pill on its tab: the stick it moves, **Speed** (up to 250), **Invert** (Off, Left / right, Up / down, Both) and **Turning it aims** (Left / right or Up / down). After you choose, set it down for a second so it finds its centre.
 
 ## Macros
 
@@ -220,7 +220,7 @@ A Joy-Con's **SL** and **SR**, or a Home button given to the game, have their ow
 ## Performance & lights for one app or game
 
 **Game settings › Performance**, for this app, or for this game only:
-- **Performance**: Usual / Standard / Medium / High. With ClusterTune or Pulse installed, this panel says so and leaves performance (and with Pulse, fan and refresh rate) to them. See [ClusterTune, Pulse and other apps](App-profiles#clustertune-pulse-and-other-apps).
+- **Performance**: Usual / Standard / Medium / High. With ClusterTune or Pulse installed, or another app that limits the CPU, this panel says so and leaves performance (and with Pulse, fan and refresh rate) to them. See [ClusterTune, Pulse and other apps](App-profiles#clustertune-pulse-and-other-apps).
 - **Fan**: Usual / Off / Quiet / Smart / Sports / Custom
 - **Refresh rate**: Usual / 60 Hz / 120 Hz
 - **Bottom screen while *app* is on top**: Usual / Keep on / Off

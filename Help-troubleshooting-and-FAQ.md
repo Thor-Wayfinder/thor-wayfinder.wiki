@@ -14,7 +14,8 @@ Wayfinder → **More → Help & status**. At the top it says "Everything is set 
 
 **If something's wrong**
 - **Bottom screen stays black**: **Turn it back on** fixes it, whatever turned it off, touch or no touch. A double tap on the black screen does it too.
-- **Screen log**: what the screens did lately. **Copy report** copies it for a bug report (see [The bottom screen stays black](#the-bottom-screen-stays-black-but-touch-still-works)).
+- **Screen log**: what the screens did lately, and when Android closed Wayfinder, your game or your home app to free memory. **Copy report** copies it for a bug report (see [The bottom screen stays black](#the-bottom-screen-stays-black-but-touch-still-works)).
+- **Gentler memory killer** (off by default): see [Wayfinder or my home app closes when a game loads](#wayfinder-or-my-home-app-closes-when-a-game-loads).
 - **Questions and fixes**: the common problems. Each one has its answer, and a **Fix** row when Wayfinder can take you to the setting.
 
 **Back up and restore**: Back up now, Send a backup, Restore from a file, and Automatic backups (see [below](#backup-and-restore)).
@@ -108,9 +109,19 @@ Turn on **Screens → Wake with a double tap**. Then it takes two taps to wake t
 ### The navigation bar keeps flashing
 Turn off **Screens → More options → Keep the navigation bar hidden**. Wayfinder then never touches the navigation bar. See [Screens, brightness & sound](Screens-brightness-and-sound#keep-the-navigation-bar-hidden).
 
-### Performance does nothing (ClusterTune or Pulse installed)
+### Performance does nothing (ClusterTune, Pulse or another app limits the CPU)
 
-That's on purpose: with ClusterTune or Pulse installed, Wayfinder leaves the CPU to it, so the two never fight. Use the tuner's own profiles. With ClusterTune 1.5 or later, the Quick panel's [ClusterTune tile](Quick-panel#the-clustertune-tile) switches them. See [ClusterTune, Pulse and other apps](App-profiles#clustertune-pulse-and-other-apps).
+That's on purpose: with ClusterTune or Pulse installed, or another app that holds the CPU limits (such as Thor Guard's CPU caps), Wayfinder leaves the CPU to it, so the two never fight. There is then no per-game performance, and the Quick panel's Performance tile changes nothing. Fan and refresh rate still work (except with Pulse, which sets them). **Help & status → Other apps on this Thor** then shows **Another app: handled**. Once the other app lets go of the limits, Performance comes back within a few seconds. Use the tuner's own profiles. With ClusterTune 1.5 or later, the Quick panel's [ClusterTune tile](Quick-panel#the-clustertune-tile) switches them. See [ClusterTune, Pulse and other apps](App-profiles#clustertune-pulse-and-other-apps).
+
+### Wayfinder or my home app closes when a game loads
+
+When a game loads, Android on the Thor often closes apps to free memory, very quickly, Wayfinder and the bottom screen's home included. Wayfinder comes back by itself, and meanwhile the controller, its button remaps and your connected controllers keep working (up to 20 seconds).
+
+To make it rarer, turn on **More → Help & status → Gentler memory killer**. Android then waits ten times longer before it closes an app, and twice as long for the game in front. Wayfinder sets it at a quiet moment, never while an app opens, and not in the first 5 minutes after the Thor starts. Nothing is written to the Thor: a restart undoes it, and Wayfinder sets it again.
+
+It is off by default because, when memory really runs out, the longer wait could freeze or restart the Thor. If the Thor restarts within 30 minutes of awake time after you turn it on, it turns itself off. It needs the Thor's system service, and it can't be used together with another memory tool, such as Thor Guard's Memory. The first time Android closes Wayfinder, your home or your game for memory, one silent notification offers it.
+
+The **Screen log** says when Android closed Wayfinder, your game or your home app, and why. Other apps are only counted, never named.
 
 ### "… can conflict"
 Another app does the same job as a part of Wayfinder (Mjolnir: the Home button; BiFrost: the stick lights; OdinTools: performance and the fan per app). The message says what to do; press it once you've read it. **Help & status → Other apps on this Thor** lists them all. See [ClusterTune, Pulse and other apps](App-profiles#clustertune-pulse-and-other-apps).
@@ -304,6 +315,8 @@ Most of what Wayfinder does stops when Wayfinder stops. A few values are kept by
 | **The speaker fix's stereo width** | Turn **Speaker sound fix** off (**More → Sound**): the width goes back to neutral. (Without Wayfinder, the widener itself is gone after a restart, so a leftover width does nothing.) |
 | **The gesture bar**, hidden with **Hide both bars** | Turn off **Screens → More options → Keep the navigation bar hidden** (see below). |
 
+**Gentler memory killer** writes nothing to the Thor: a restart undoes it. After an uninstall, it stays on until the Thor restarts.
+
 **AYN's own switches:** what you change with the Quick panel's Android and Thor shortcuts, the battery switches, **Face buttons** (Controller → The Thor) or **Home needs two presses** are the Thor's (or Android's) own settings. They stay as you set them, just as if you had changed them in AYN's drawer or settings.
 
 ### The gesture bar stays hidden after I uninstalled Wayfinder
@@ -329,7 +342,7 @@ To help, please include:
 3. The app or game (and emulator) you were using.
 4. What **More → Help & status** shows under Status, including the **Input layer** row.
 5. For sleep or battery problems: **Battery → Sleep & standby → What it did → Copy report**, and paste it.
-6. For a screen that goes black or won't come back: **More → Help & status → Screen log → Copy report**, and paste it (read it first: it can name an app, see [above](#the-bottom-screen-stays-black-but-touch-still-works)).
+6. For a screen that goes black or won't come back, or an app Android closed: **More → Help & status → Screen log → Copy report**, and paste it (read it first: it can name an app, see [above](#the-bottom-screen-stays-black-but-touch-still-works)).
 
 **Security problems:** please don't open a public issue. Use **Report a vulnerability** on the repository's **Security** tab (private).
 

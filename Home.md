@@ -31,13 +31,13 @@ Button letters (A, B, X, Y) in this wiki are the letters printed on the Thor. If
 **Start here**
 - [Getting started](Getting-started): install Wayfinder, the welcome tour, the Hub, what it asks for, what "Ready" means.
 - [Features & simple setup](Features-and-simple-setup): just the screen switcher, or everything. Turn parts on or off.
-- [Where things moved](Where-things-moved): coming from 1.4.1? What has a new place or a new name.
+- [Where things moved](Where-things-moved): coming from 1.4.1 or 1.5? What has a new place or a new name.
 
 **Everyday use**
 - [Two screens](Two-screens): move and swap apps, "Opens on", app pairs, recent apps, closing apps, Home on one screen or both.
 - [The controller](The-controller): which screen has the controller, combos, the combo list (hold Home), the AYN button, where Game controls work, Test it.
 - [Bluetooth and USB controllers](Bluetooth-and-USB-controllers): every controller you connect, its page and its settings.
-- [Quick panel](Quick-panel): the panel you open with the AYN button. Brightness, volume, performance, live readings and shortcut tiles (also tiles that open an app, an app pair or a Wayfinder page).
+- [Quick panel](Quick-panel): the panel you open with the AYN button. Brightness, volume, performance, live readings, music and shortcut tiles (also tiles that open an app, an app pair or a Wayfinder page), on pages you can add and name.
 - [Screens, brightness & sound](Screens-brightness-and-sound): the Screens page (brightness, the bottom screen, where Wayfinder opens, screenshots) and the Sound page (volume per screen, speaker fix, headphones & Bluetooth EQ with EQ import, volume boost).
 
 **For games**
@@ -48,7 +48,7 @@ Button letters (A, B, X, Y) in this wiki are the letters printed on the Thor. If
 
 **Your Thor**
 - [Stick lights](Stick-lights): the lights around the sticks, and their low battery blink.
-- [Sleep & battery](Sleep-and-battery): the Battery page. What the Thor draws now, charging (80 % limit, direct power), sleep & standby.
+- [Sleep & battery](Sleep-and-battery): the Battery page. What the Thor draws now, charging (80 % limit, direct power, and resting the battery by itself), sleep & standby.
 - [Appearance](Appearance): theme, colour sets, Glass or Plain, button colours, and the Hints & pop-ups page.
 
 **When something is wrong**

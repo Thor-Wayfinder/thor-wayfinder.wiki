@@ -40,6 +40,13 @@ they close.
 **When the bottom screen goes dark,** the controller moves to the top screen. With **Always bottom**, it goes back down
 when the bottom screen wakes.
 
+**When you dock** to a TV, a monitor or glasses, the controller moves to the main screen, so it never stays on the dark
+bottom screen.
+
+**If Android closes Wayfinder** to free memory (often while a game loads), the controller, its button remaps and your
+connected controllers keep working until Wayfinder is back, up to 20 seconds. See
+[Help](Help-troubleshooting-and-FAQ#wayfinder-or-my-home-app-closes-when-a-game-loads).
+
 Not sure where the controller is? **Hold Home**: the list says it on its second line.
 
 ## Combos
@@ -92,6 +99,7 @@ These have **no combo by default**. Give them one with **+ Add a combo**:
 - **AYN's mouse mode** (the Thor's own: a stick click picks the stick)
 - **Guide & notes**, **Gyro on / off**, **Guide button (Xbox / PS)** (a press of the Xbox or PS
   button for the game, for Moonlight or Steam Link)
+- **Show the keyboard**: shows or hides Wayfinder Keyboard's keys for the text box in use
 - **Quick panel** (the AYN button already opens it), **AYN's drawer**
 - **Frame rate (FPS)**, **Record the screen**
 - **Play / pause**, **Next track**, **Previous track**: the music or video playing in the background

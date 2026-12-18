@@ -20,10 +20,10 @@ This is on by default: **Controller → Settings for every controller → Wayfin
 | **Xbox** (over Bluetooth) | A confirms. An Xbox Series pad's Share is its Back. LT / RT press L2 / R2, so Home + LT / RT and trigger changes work on them. Rumble. |
 | **Switch Pro** | A on the right confirms. Capture is its Back. Aim with motion. Rumble. |
 | **Joy-Cons** | One alone, one held sideways, or a left + right pair as one controller (below). A pair's Capture is its Back. A single left Joy-Con held upright uses Capture as its Home. Aim with motion. |
-| **8BitDo** | In Switch mode, Wayfinder knows its layout (it reads it like a Switch Pro Controller). In another mode it guesses the buttons. If one is wrong, use Set up its buttons. |
+| **8BitDo** | In Switch mode, Wayfinder knows its layout (it reads it like a Switch Pro Controller). In DInput mode it gets its printed button order. In another mode it guesses the buttons. If one is wrong, use Set up its buttons. |
 | **Other gamepads** | Read from what the controller reports. If a button or stick is read wrong, use Set up its buttons. |
 
-**Every controller gets the Thor's buttons.** Its own Home button works as the Thor's Home: tap it to go home, hold it for your combos (PS on a PlayStation controller, the Xbox button on an Xbox one). A controller with a Home button but no spare button uses **Home + Select** for Back and **Home + Start** for the AYN button. On a controller without a Home button, hold **Select + Start** for your combos. You can change them on its page with **Home, Back and AYN buttons**: press the row, then press the button you want for each one. The three can trade buttons. For example, put Back on an Xbox controller's Xbox button and Home moves to Share.
+**Every controller gets the Thor's buttons.** Its own Home button works as the Thor's Home: hold it for your combos (PS on a PlayStation controller, the Xbox button on an Xbox one). A tap opens the [Quick panel](Quick-panel#open-and-close-it), and a second tap goes home; with **Home opens the panel** off (Wayfinder → **Quick panel**), a tap goes home. A controller with a Home button but no spare button uses **Home + Select** for Back and **Home + Start** for the AYN button. On a controller without a Home button, hold **Select + Start** for your combos. You can change them on its page with **Home, Back and AYN buttons**: press the row, then press the button you want for each one. The three can trade buttons. For example, put Back on an Xbox controller's Xbox button and Home moves to Share.
 
 **Joy-Cons:** to make a left and a right Joy-Con one controller, hold L on the left one and R on the right one together for a second, or turn on **Combine Joy-Cons** (Settings for every controller → More options). A single Joy-Con can be held sideways as a small controller of its own: hold SL + SR for a moment, or turn on **Held sideways** on its page.
 
@@ -34,7 +34,7 @@ This is on by default: **Controller → Settings for every controller → Wayfin
 - **Face buttons**: Automatic (its maker's layout: PlayStation and Xbox controllers confirm with their bottom button, Nintendo ones with A on the right, in games too), Like the Thor, Nintendo, Xbox or PlayStation. Each choice is a picture of the four buttons, with the one that confirms ringed. Docked, a choice of Nintendo, Xbox or PlayStation stays that controller's own, in Wayfinder, Android and games: a DualSense set to PlayStation confirms with ✕ (the card says "Docked now: ✕ confirms."). Undocked, while it plays as the Thor's controller (its switch below), the choice is greyed and the Thor's face buttons apply.
 - **Sticks and deadzone**: **Test it** tests that controller, and **Re-centre its sticks** is right under it. The deadzone it suggests is that controller's own.
 - **In games**: **Its buttons in games** can be Like the Thor's (each game's Game controls work on it too), Its own (the same in every game, set in Game controls) or Plain (each button is itself).
-- **Home and combos**: **What PS does** (or the Xbox button, or Home): **Home** (a tap goes home, hold it for your combos), **Game + combos** (a tap goes to the game, hold it for your combos) or **Game only**. Then **Home, Back and AYN buttons**, drawn on the controller, and **Touchpad moves the pointer** on a PlayStation controller.
+- **Home and combos**: **What PS does** (or the Xbox button, or Home): **Home** (a tap opens the Quick panel or goes home, hold it for your combos), **Game + combos** (a tap goes to the game, hold it for your combos) or **Game only**. Then **Home, Back and AYN buttons**, drawn on the controller, and **Touchpad moves the pointer** on a PlayStation controller.
 - **Motion** (Nintendo controllers): **Aim with motion** (turn and tilt the controller to move a stick), with **Speed**, **Invert** and **Turning it aims**.
 - **When it's read wrong**: **Set up its buttons** (a wizard: press each button it asks for) and **Back to automatic buttons**.
 - **What games see**: who is player 1, 2 and 3 in games, **Plays as the Thor's controller** (below), its name and player number in games, and **Find it** (it rumbles for a moment).
@@ -102,6 +102,7 @@ Hold **both stick clicks (L3 + R3) for 2 seconds** on any controller to turn on 
 - A Home button known only by a number is named by the controller's own Home name, or Home.
 - Over RetroArch, the touchpad pointer doesn't show, because RetroArch takes the pointer for itself.
 - Docked with **On a TV or monitor** on, the Thor's own buttons are off until you unplug the screen.
+- When Android closes Wayfinder to free memory (often while a game loads), your controllers keep working until it is back, up to 20 seconds. See [Help](Help-troubleshooting-and-FAQ#wayfinder-or-my-home-app-closes-when-a-game-loads).
 - If controllers misbehave, turn off **Controller → Settings for every controller → Wayfinder handles controllers**. AYN's system then reads them again, as in 1.4.1.
 
 ## See also

@@ -4,6 +4,19 @@ Coming from **1.4.1**? Some settings moved or got a clearer name in 1.5. **Nothi
 
 The tables below go from 1.4.1 straight to 1.5. Further down, the same changes are listed beta by beta, for anyone who followed the betas.
 
+## New in 1.5.1
+
+Coming from 1.5? Nothing moved in 1.5.1. These are the new places:
+- Quick panel → **Arrange** → the **+** after the page names: **New page**. **X** on a page name: **Page options** (name, move, delete). See [Pages of your own](Quick-panel#pages-of-your-own).
+- Quick panel → **Arrange** → two new shortcuts: **Close this app** and **Power off**.
+- Quick panel → **Home opens the panel** (on).
+- More → Help & status → If something's wrong → **Gentler memory killer** (off). See [Help](Help-troubleshooting-and-FAQ#wayfinder-or-my-home-app-closes-when-a-game-loads).
+- Battery → Charging → **Rest the battery by itself** (off).
+- Keyboard → **Half-screen keys** (on), and **Keep a thin bar** → what the bar says: **Full**, **Short** or **Empty**.
+- Keyboard → More options → Keyboard & mouse for games → **Scroll strip** (off), and **Pointer speed** → **Plus and minus buttons**.
+- Controller → Combos → + Add a combo → **Show the keyboard**.
+- Game controls → Gyro → More gyro feel → **Game's stick curve** (off).
+
 ## Controller
 
 | In 1.4.1 | In 1.5 |
